@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2545">
+<title>ESCAPE — AL SHAER FAMILY — GREECE WINTER EXPERIENCE</title>
+<style>
+:root{--navy:#0b2545;--blue:#1f6fb2;--wh:#fbf8f2;--gold:#c9a24a;--tq:#4fa8a0;--card:#fff;--ink:#14243b;--mut:#6b7a90;--line:#e6e0d3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--wh);color:var(--ink);font:15px/1.5 -apple-system,"Segoe UI",Tahoma,Arial,sans-serif;padding-bottom:76px}
+header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:14px 16px 12px;position:sticky;top:0;z-index:5}
+header b{display:block;font:700 12px/1.3 Georgia,serif;letter-spacing:.6px;direction:ltr;text-align:center}
+header small{display:block;text-align:center;color:var(--gold);font-size:11px;direction:ltr;letter-spacing:2px}
+main{padding:12px}
+h2{font-size:18px;margin:8px 2px 10px;color:var(--navy)}h3{font-size:15px;margin:0 0 6px}
+.card{background:var(--card);border-radius:18px;box-shadow:0 2px 10px #0b254512;margin:0 0 12px;overflow:hidden;border:1px solid var(--line)}
+.pad{padding:12px}
+.ph{height:150px;background:linear-gradient(135deg,#e6edf5,#dbe9e7);display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:12px;text-align:center;position:relative;direction:ltr}
+.ph img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.cr{position:absolute;bottom:4px;left:6px;background:#0008;color:#fff;font-size:10px;padding:1px 6px;border-radius:8px;font-style:normal}
+.row{display:flex;gap:8px;flex-wrap:wrap}.sp{justify-content:space-between;align-items:center}
+.btn{flex:1 1 auto;min-height:44px;padding:8px 12px;border-radius:14px;border:0;background:var(--navy);color:#fff;font:600 14px inherit;text-align:center;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.btn.b2{background:var(--blue)}.btn.tq{background:var(--tq)}.btn.gd{background:var(--gold);color:#241a02}.btn.ln{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}.btn.sm{min-height:40px;font-size:13px;padding:4px 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chip{flex:none;min-height:40px;padding:6px 14px;border-radius:20px;border:1.5px solid var(--line);background:#fff;font:600 13px inherit;color:var(--navy);cursor:pointer}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;background:#e4f1ef;color:#1e6b64;margin:0 0 2px 4px}
+.tag.g{background:#f5ecd3;color:#7a5c10}.tag.r{background:#fbe5e1;color:#a03225}.tag.n{background:#e3ebf5;color:#1f4f82}
+.mut{color:var(--mut);font-size:12px}.en{direction:ltr;text-align:right;font-weight:700;color:var(--navy);font-size:14px}
+nav{position:fixed;bottom:0;inset-inline:0;background:#fff;border-top:1px solid var(--line);display:flex;padding:4px 2px calc(4px + env(safe-area-inset-bottom));z-index:6}
+nav button{flex:1;background:0;border:0;min-height:54px;color:var(--mut);font:600 10.5px inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer;padding:0}
+nav button.on{color:var(--blue)}nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:18px;border-radius:20px;margin-bottom:12px}
+.hero .big{font-size:42px;font-weight:800;color:var(--gold);line-height:1}
+.strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}.strip>div{flex:none;min-width:66px;text-align:center;background:#f2f6fa;border-radius:12px;padding:6px 4px;font-size:12px}
+.day{border-inline-start:4px solid var(--gold);padding:8px 10px;margin:6px 0;background:#faf7ef;border-radius:10px}
+.it{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}.it.done .t{text-decoration:line-through;opacity:.5}.it .t{flex:1}
+.x{background:0;border:0;color:#a03225;font-size:22px;min-width:40px;min-height:40px;cursor:pointer}
+input[type=checkbox]{width:24px;height:24px;accent-color:var(--tq);flex:none}
+input[type=number]{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font:16px inherit;direction:ltr;text-align:left}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:0 12px}summary{min-height:50px;display:flex;align-items:center;font-weight:700;color:var(--navy);cursor:pointer}
+#sheet{position:fixed;inset:0;background:#0007;z-index:20;display:none;align-items:flex-end}#sheet.on{display:flex}
+#sheet>div{background:#fff;width:100%;max-height:80vh;overflow:auto;border-radius:22px 22px 0 0;padding:14px}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:20px;z-index:30;display:none;font-size:14px}
+.warn{background:#fff6e0;border:1px solid #ecd48b;border-radius:12px;padding:8px 10px;font-size:13px;margin:6px 0}
+.gr{direction:ltr;text-align:left;font-weight:700;color:var(--navy);background:#f2f6fa;border-radius:10px;padding:8px;margin:2px 0 8px}
+.mapbox{height:calc(100vh - 300px);min-height:340px;border-radius:16px;border:1px solid var(--line);overflow:hidden;direction:ltr}.leg{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--mut);margin:4px 2px 8px}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:3px;vertical-align:middle}.pin{background:#d81b60;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font:700 11px sans-serif;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop{direction:rtl;text-align:right;min-width:190px}.pop .btn{min-height:34px;font-size:12px;padding:2px 8px}
+.src{font-size:11px;color:var(--mut)}.src a{color:var(--blue)}
+</style>
+</head>
+<body>
+<header><b>ESCAPE — AL SHAER FAMILY — GREECE WINTER EXPERIENCE</b><small>15 DEC 2026 — 2 JAN 2027</small></header>
+<main id="view"></main>
+<nav id="nav"></nav>
+<div id="sheet"><div id="sheetc"></div></div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc=encodeURIComponent, KEY='escape_gr26_v1';
+const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+/* ---------- state (one versioned key) ---------- */
+function fresh(){const plan={};Object.keys(SEED).forEach(d=>plan[d]=SEED[d].map(id=>({id,done:0,s:1})));return{v:1,plan,meals:{},pack:{}}}
+let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)return s}catch(e){}return fresh()})();
+const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
+/* ---------- days ---------- */
+const DAYS=[];LEGS.forEach(([a,b,ar])=>{for(let t=Date.parse(a+'T12:00Z');t<=Date.parse(b+'T12:00Z');t+=864e5)DAYS.push({date:new Date(t).toISOString().slice(0,10),area:ar})});
+const dayOf=d=>DAYS.find(x=>x.date==d);
+const locOf=d=>{const x=dayOf(d);return DAYLOC[d]||AREALOC[x?x.area:'ch']};
+const todayStr=()=>new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Athens'});
+const dlabel=d=>{const t=new Date(d+'T12:00Z');return AR(t.getUTCDate())+' '+['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'][t.getUTCMonth()]+' · '+['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'][t.getUTCDay()]};
+const curDay=()=>{const t=todayStr();return t<DAYS[0].date?DAYS[0].date:t>DAYS[DAYS.length-1].date?DAYS[DAYS.length-1].date:t};
+/* ---------- links ---------- */
+const maps=(q,c)=>'https://www.google.com/maps/search/?api=1&query='+(c?c[0]+','+c[1]:enc(q+', Greece'));
+const waze=(q,c)=>c?'https://waze.com/ul?ll='+c[0]+','+c[1]+'&navigate=yes':'https://waze.com/ul?q='+enc(q+', Greece')+'&navigate=yes';
+const ll=o=>o&&o.lat!=null?[o.lat,o.lon]:null;
+const yt=q=>'https://www.youtube.com/results?search_query='+enc(q+' Greece');
+const pq=p=>p.en.replace(/\s*\(.*?\)/g,'')+', '+p.town;
+function links(q,ytq,c){return `<div class="row" style="margin-top:8px"><a class="btn b2 sm" target="_blank" rel="noopener" href="${maps(q,c)}">Google Maps</a><a class="btn tq sm" target="_blank" rel="noopener" href="${waze(q,c)}">Waze</a><a class="btn ln sm" target="_blank" rel="noopener" href="${yt(ytq)}">YouTube</a><a class="btn gd sm" target="_blank" rel="noopener" href="${maps(q)}">التقييم في Google</a></div>`}
+/* coordinates: COORDS (data.js) -> lat/lon on places */
+[...P,...KIDS_EXTRA].forEach(p=>{const c=COORDS[p.id];p.lat=c?c[0]:null;p.lon=c?c[1]:null});
+/* ---------- currency ---------- */
+let FX=null;try{FX=JSON.parse(localStorage.getItem('esc26_fx'))}catch(e){}
+async function loadFX(){
+ let o=null;
+ try{const r=await fetch('https://open.er-api.com/v6/latest/EUR');const j=await r.json();if(j.rates&&j.rates.BHD)o={rate:j.rates.BHD,src:'open.er-api.com',asof:j.time_last_update_utc}}catch(e){}
+ if(o){o.t=Date.now();localStorage.setItem('esc26_fx',JSON.stringify(o));FX=Object.assign({live:1},o)}else if(FX)FX.live=0;
+ if(FX&&!document.activeElement.matches('input'))render(1)
+}
+const bhd=e=>FX?(e*FX.rate).toFixed(3):'—';
+const priceH=p=>p?`<div class="warn" style="background:#eef6f5;border-color:#bcdcd8">السعر: <b>€${p.eur}</b> ≈ <b>BHD ${bhd(p.eur)}</b><br><span class="mut">${esc(p.note)} · <a href="${p.src}" target="_blank" rel="noopener">المصدر</a> · تحقق ${V}</span></div>`:'<div class="mut">السعر: غير مؤكد</div>';
+const fxLine=()=>FX?`1 EUR = <b>${FX.rate.toFixed(4)}</b> BHD<br><span class="mut">المصدر: ${esc(FX.src)} · تاريخ السعر: ${esc(FX.asof)} · جُلب: ${new Date(FX.t).toLocaleString('ar-BH')}${FX.live?'':' · (محفوظ - بدون إنترنت)'}</span>`:'<span class="mut">جاري جلب السعر… (غير متوفر حالياً)</span>';
+/* ---------- weather ---------- */
+const WX={};
+const WC=c=>c==0?'صافي':c<=3?'غائم جزئياً':c<=48?'ضباب':c<=57?'رذاذ':c<=67?'مطر':c<=77?'ثلج':c<=82?'زخات مطر':c<=86?'زخات ثلج':'عاصفة رعدية';
+function wx(k){return WX[k]||(WX[k]=(async()=>{
+ const l=LOCS.find(x=>x.k==k),ck='esc26_wx_'+k;
+ try{const u=`https://api.open-meteo.com/v1/forecast?latitude=${l.lat}&longitude=${l.lon}&current=temperature_2m,apparent_temperature,precipitation,snowfall,wind_speed_10m,weather_code&hourly=temperature_2m,apparent_temperature,precipitation_probability,snowfall,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_min,precipitation_sum,precipitation_probability_max,snowfall_sum,wind_speed_10m_max,sunrise,sunset&timezone=Europe%2FAthens&forecast_days=16`;
+  const r=await fetch(u);if(!r.ok)throw 0;const o={t:Date.now(),j:await r.json()};localStorage.setItem(ck,JSON.stringify(o));return o}
+ catch(e){delete WX[k];const c=localStorage.getItem(ck);if(c){const o=JSON.parse(c);o.stale=1;return o}throw e}})())}
+function cloth(fl,snow){
+ const b=snow||fl<0?4:fl<5?3:fl<10?2:fl<=15?1:0;
+ const T=[['قميص/بلوزة خفيفة وجاكيت خفيف للمساء','جاكيت خفيف وبنطلون طويل','لبس خفيف وكنزة رقيقة'],
+ ['جاكيت متوسط وكنزة','جاكيت متوسط وكنزة وشال','جاكيت متوسط + كنزة صوف'],
+ ['جاكيت ثقيل وكنزة صوف وقفازات خفيفة','جاكيت ثقيل وكنزة صوف وقفازات خفيفة','جاكيت ثقيل + طبقة حرارية + قفازات'],
+ ['معطف دافئ وطبقات وقبعة وقفازات وشال','معطف دافئ وطبقات وقبعة وقفازات وشال','معطف دافئ + طبقتين حراريتين + قبعة وقفازات وشال'],
+ ['ملابس ثلج: طبقة حرارية، جاكيت وبنطلون مقاومين للماء، حذاء ثلج، قفازات','ملابس ثلج: طبقة حرارية، جاكيت وبنطلون مقاومين للماء، حذاء ثلج، قفازات','ملابس ثلج كاملة + ٣ طبقات حرارية + حذاء ثلج']][b];
+ const extra=b>=1?' · احتياط: قفازات وجوارب زيادة لهالة':'';
+ return `<div class="pad"><b>اللبس المقترح</b> <span class="mut">(حسب الإحساس ${AR(Math.round(fl))}°)</span><div>محمد: ${T[0]}</div><div>الزوجة: ${T[1]}</div><div>هالة: ${T[2]}${extra}</div></div>`}
+const hr=t=>AR(t.slice(11,16));
+function curH(j){const i=j.hourly.time.findIndex(t=>t>=j.current.time.slice(0,13));return i<0?0:i}
+function curCard(o,l){const j=o.j,c=j.current,d=j.daily,snow=c.snowfall>0||d.snowfall_sum[0]>0;
+ return `<div class="card"><div class="pad"><div class="row sp"><h3>${l.ar}</h3><span class="mut">${esc(WC(c.weather_code))}</span></div>
+ <div class="row sp"><span style="font-size:40px;font-weight:800;color:var(--navy)">${AR(Math.round(c.temperature_2m))}°</span><span>الإحساس <b>${AR(Math.round(c.apparent_temperature))}°</b><br>العظمى ${AR(Math.round(d.temperature_2m_max[0]))}° · الصغرى ${AR(Math.round(d.temperature_2m_min[0]))}°</span></div>
+ <div class="mut">مطر ${AR(d.precipitation_probability_max[0])}٪ (${AR(d.precipitation_sum[0])} مم) · ثلج ${AR(d.snowfall_sum[0])} سم · رياح ${AR(Math.round(c.wind_speed_10m))} كم/س · شروق ${hr(d.sunrise[0])} · غروب ${hr(d.sunset[0])}</div></div>${cloth(c.apparent_temperature,snow)}
+ <div class="pad src">المصدر: Open-Meteo · آخر تحديث: ${new Date(o.t).toLocaleString('ar-BH')}${o.stale?' · (محفوظ - بدون إنترنت)':''}</div></div>`}
+function hourly(o){const j=o.j,i=curH(j);let h='';for(let k=i;k<i+24&&k<j.hourly.time.length;k++)h+=`<div>${hr(j.hourly.time[k])}<br><b>${AR(Math.round(j.hourly.temperature_2m[k]))}°</b><br>مطر ${AR(j.hourly.precipitation_probability[k]||0)}٪</div>`;return `<div class="strip">${h}</div>`}
+function tripStrip(o){const d=o.j.daily;return DAYS.map(x=>{const i=d.time.indexOf(x.date);return `<div class="day"><div class="row sp"><b>${dlabel(x.date)}</b><span class="mut">${AREAS[x.area]}</span></div>${i<0?'<span class="tag g">تقدير مناخي — مو توقع مؤكد</span>':`${esc(WC(d.weather_code[i]))} · ${AR(Math.round(d.temperature_2m_max[i]))}° / ${AR(Math.round(d.temperature_2m_min[i]))}° · مطر ${AR(d.precipitation_probability_max[i])}٪ · ثلج ${AR(d.snowfall_sum[i])} سم`}</div>`}).join('')}
+/* ---------- photos (Wikipedia REST, lazy) ---------- */
+const IMG=(()=>{try{return JSON.parse(localStorage.getItem('esc26_img'))||{}}catch(e){return{}}})();
+const iob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){iob.unobserve(e.target);loadImg(e.target)}}),{rootMargin:'250px'});
+async function loadImg(el){const t=el.dataset.wiki;
+ if(IMG[t]===undefined){try{const r=await fetch('https://en.wikipedia.org/api/rest_v1/page/summary/'+enc(t));if(!r.ok&&r.status!=404)return;const j=r.ok?await r.json():{};IMG[t]=(j.thumbnail&&j.thumbnail.source)||0;localStorage.setItem('esc26_img',JSON.stringify(IMG))}catch(e){return}}
+ if(IMG[t]){const i=new Image();i.alt=el.dataset.n;i.onload=()=>{el.querySelector('span').style.display='none';el.prepend(i);el.insertAdjacentHTML('beforeend','<i class="cr">Wikipedia</i>')};i.src=IMG[t]}
+ else{const s=el.querySelector('span');if(s)s.firstChild.textContent='لا توجد صورة موثقة'}}
+const photo=p=>`<div class="ph" ${p.wiki?`data-wiki="${esc(p.wiki)}" data-n="${esc(p.en)}"`:''}><span>${p.wiki?'جاري تحميل الصورة…':'لا توجد صورة موثقة'}<br>${esc(p.en)}</span></div>`;
+/* ---------- cards ---------- */
+const hrNow=+new Date().toLocaleString('en-GB',{timeZone:'Europe/Athens',hour:'2-digit',hour12:false});
+const F={area:'all',tags:[],meal:hrNow<11?'b':hrNow<16?'l':'d',halal:'',rarea:dayOf(curDay()).area,lim:20};
+function placeCard(p){
+ return `<div class="card">${photo(p)}<div class="pad"><div class="en">${esc(p.en)}</div><h3>${esc(p.ar)}</h3>
+ <span class="tag n">${AREAS[p.area]}</span><span class="tag">${HALA[p.hala]}</span><span class="tag g">${p.io=='i'?'داخلي':p.io=='o'?'خارجي':'داخلي/خارجي'}</span>${p.tags.filter(t=>t!='i').map(t=>`<span class="tag g">${TAGS[t]}</span>`).join('')}
+ <p style="margin:6px 0">${esc(p.d)}</p>${priceH(PRICE[p.id])}${links(pq(p),p.en+' '+p.town,ll(p))}
+ <div class="row" style="margin-top:8px"><button class="btn sm" data-a="add" data-k="p" data-id="${p.id}">+ أضف ليوم</button></div></div></div>`}
+const isOSM=r=>r.src.includes('openstreetmap.org');
+function restCard(r){const o=isOSM(r),[n0,w]=r.note.split(' · الموقع: ');return `<div class="card"><div class="pad"><div class="en">${esc(r.en)}</div><span class="tag n">${AREAS[r.area]}</span><span class="tag ${o?'n':'g'}">${o?'OSM':'مصدر سياحي'}</span>
+ <span class="tag ${r.halal=='p'?'r':r.halal=='u'?'g':''}">${HALALTXT[r.halal]}</span>${r.fam?'<span class="tag">عائلي</span>':''}
+ <div class="mut">${esc(r.cuisine)} · ${r.meals.map(m=>MEALS[m]).join('، ')}${r.band?' · الفئة السعرية '+r.band:''}</div>
+ <p style="margin:6px 0">${esc(n0)}${w?` · <a href="${esc(w)}" target="_blank" rel="noopener">الموقع</a>`:''}</p><div class="mut">الأسعار: غير مؤكد</div><div class="src">${o?`المصدر: <a href="${r.src}" target="_blank" rel="noopener">OpenStreetMap</a> © المساهمون · مو موثّق شخصياً`:`المصدر: <a href="${r.src}" target="_blank" rel="noopener">رابط</a> · تحقق ${V}`}</div>${links(r.q,r.en+' '+r.town,ll(r))}
+ <div class="row" style="margin-top:8px"><button class="btn sm" data-a="add" data-k="r" data-id="${r.id}" data-slot="${F.meal=='cs'?'c':F.meal||'l'}">+ أضف لوجبة</button></div></div></div>`}
+const chips=(arr,on,a)=>`<div class="chips">${arr.map(([v,l])=>`<button class="chip ${on(v)?'on':''}" data-a="${a}" data-v="${v}">${l}</button>`).join('')}</div>`;
+const find=(k,id)=>k=='r'?R.find(r=>r.id==id):[...P,...KIDS_EXTRA,...OUTX].find(p=>p.id==id);
+/* ---------- views ---------- */
+const TABS=[['home','الرئيسية','M3 11l9-8 9 8v10h-6v-6H9v6H3z'],['places','الأماكن','M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4'],['food','المطاعم','M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10'],['map','الخريطة','M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14'],['plan','جدولي','M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['more','المزيد','M5 12h.01M12 12h.01M19 12h.01']];
+const SUBTABS=['hala','wx','shop'];
+let tab='home',wxSel=null;
+$('#nav').innerHTML=TABS.map(t=>`<button data-a="tab" data-v="${t[0]}"><svg viewBox="0 0 24 24"><path d="${t[2]}"/></svg>${t[1]}</button>`).join('');
+function planBlock(d){const pl=(S.plan[d]||[]).map((it,i)=>({it,i,p:find('p',it.id)})).filter(x=>x.p),ml=S.meals[d]||[];
+ const rows=pl.map(({it,i,p})=>`<div class="it ${it.done?'done':''}"><input type="checkbox" ${it.done?'checked':''} data-a="done" data-d="${d}" data-i="${i}"><span class="t">${esc(p.ar)} <span class="mut">${esc(p.en)}</span>${it.s?' <span class="tag g">اقتراح</span>':''}</span><a class="btn sm ln" target="_blank" rel="noopener" href="${maps(pq(p),ll(p))}">خريطة</a><button class="x" data-a="del" data-d="${d}" data-i="${i}" aria-label="حذف">×</button></div>`).join('');
+ const mr=ml.map((m,i)=>{const r=find('r',m.id);return r?`<div class="it ${m.done?'done':''}"><input type="checkbox" ${m.done?'checked':''} data-a="mdone" data-d="${d}" data-i="${i}"><span class="t"><span class="tag">${MEALS[m.slot]}</span>${esc(r.en)}</span><a class="btn sm ln" target="_blank" rel="noopener" href="${maps(r.q,ll(r))}">خريطة</a><button class="x" data-a="mdel" data-d="${d}" data-i="${i}" aria-label="حذف">×</button></div>`:''}).join('');
+ return (SEEDNOTE[d]?`<div class="warn">${esc(SEEDNOTE[d])}</div>`:'')+(rows||mr?rows+mr:'<div class="mut">ما في شي مضاف لليوم</div>')}
+function home(){const d=curDay(),before=todayStr()<DAYS[0].date,n=Math.ceil((Date.parse(DAYS[0].date+'T00:00:00+02:00')-Date.now())/864e5),x=dayOf(d),idx=DAYS.indexOf(x)+1;
+ return `<div class="hero"><div style="color:#cfe0f3;font-size:12px">عائلة الشاعر · محمد، الزوجة، هالة</div>
+ ${before?`<div class="big">${AR(n)}</div><div>يوم على الرحلة · تبدأ 15 ديسمبر</div>`:`<div class="big">${AR(idx)}/${AR(DAYS.length)}</div><div>يوم الرحلة · ${dlabel(d)}</div>`}
+ <div style="margin-top:8px">${before?'أول يوم: ':'اليوم: '}<b>${AREAS[x.area]}</b></div></div>
+ <div class="card"><div class="pad"><h3>${before?'طقس أول يوم':'طقس اليوم'}</h3><div id="hw" class="mut">جاري التحميل…</div></div></div>
+ <div class="card"><div class="pad"><h3>خطة ${before?'أول يوم':'اليوم'} · ${dlabel(d)}</h3>${planBlock(d)}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="tab" data-v="places">+ أماكن</button><button class="btn sm b2" data-a="tab" data-v="food">+ مطاعم</button></div></div></div>
+ <div class="card"><div class="pad"><h3>سعر اليورو</h3>${fxLine()}</div></div>`}
+function places(){const L=P.filter(p=>(F.area=='all'||p.area==F.area)&&F.tags.every(t=>p.tags.includes(t)));
+ return chips([['all','الكل'],...Object.entries(AREAS)],v=>F.area==v,'farea')+chips(Object.entries(TAGS),v=>F.tags.includes(v),'ftag')+`<div class="mut" style="margin-bottom:8px">${AR(L.length)} مكان من ${AR(P.length)}</div>`+L.map(placeCard).join('')}
+const MT=[['b','ريوق'],['l','غدا'],['d','عشا'],['cs','قهوة وحلا']];
+const HF=[['','كل الحالات'],['cv','حلال (إفادة)'],['s','بحري وخضار'],['np','بدون خنزير ظاهر']];
+function food(){const hf=h=>!F.halal||(F.halal=='np'?h!='p':F.halal.includes(h));
+ const L=R.filter(r=>(F.rarea=='all'||r.area==F.rarea)&&(F.meal=='cs'?(r.meals.includes('c')||r.meals.includes('s')):r.meals.includes(F.meal))&&hf(r.halal));
+ return chips(MT,v=>F.meal==v,'fmeal')+chips([['all','كل المناطق'],...Object.entries(AREAS)],v=>F.rarea==v,'frarea')+chips(HF,v=>F.halal==v,'fhalal')
+ +`<div class="warn">ما نقول عن مطعم "حلال" بدون دليل. الأغلب غير مؤكد: اسأل المطعم دائماً (بطاقة الأكل بـ المزيد). وسم <b>OSM</b> = قوائم OpenStreetMap مو موثقة شخصياً، تأكد من المواعيد. <b>مصدر سياحي</b> = مرجع سياحي.</div><div class="mut" style="margin-bottom:8px">${AR(L.length)} مطعم</div>`+L.slice(0,F.lim).map(restCard).join('')+(L.length>F.lim?`<button class="btn ln" style="width:100%" data-a="rmore">عرض المزيد (${AR(L.length-F.lim)})</button>`:'')}
+const back='<button class="btn sm ln" style="margin-bottom:8px" data-a="tab" data-v="more">‹ المزيد</button>';
+function hala(){return back+`<div class="warn">هالة (٦ سنوات): لبس ثلج كامل، قفازات وجوارب احتياط، وإشراف دائم قرب الماء والجبل.</div>`+[...KIDS_IDS.map(i=>find('p',i)),...KIDS_EXTRA].map(placeCard).join('')+'<div class="mut">Jumbo وMoustakas Toys: ما تأكدنا من فروع محددة، فما أضفناها.</div>'}
+function wxView(){wxSel=wxSel||locOf(curDay());return back+chips(LOCS.map(l=>[l.k,l.ar]),v=>wxSel==v,'wloc')+'<div id="wbox" class="mut">جاري التحميل…</div>'}
+function plan(){return DAYS.map(x=>`<div class="card"><div class="pad"><div class="row sp"><h3>${dlabel(x.date)}</h3><span class="tag n">${AREAS[x.area]}</span></div>${planBlock(x.date)}<button class="btn sm ln" data-a="addday" data-d="${x.date}">+ إضافة</button></div></div>`).join('')+`<div class="row"><button class="btn gd" data-a="export">تصدير نسخة JSON</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label><button class="btn ln" data-a="reset">إرجاع الاقتراحات</button></div>`}
+function more(){const pk=Object.entries(PACK).map(([w,l])=>`<details><summary>${w=='common'?'أغراض عامة':'شنطة '+w}</summary>${l.map(it=>`<label class="it"><input type="checkbox" data-a="pack" data-k="${esc(w+'|'+it)}" ${S.pack[w+'|'+it]?'checked':''}><span class="t">${esc(it)}</span></label>`).join('')}</details>`).join('');
+ return `<div class="row" style="margin-bottom:10px"><button class="btn b2" data-a="tab" data-v="shop">التسوق والآوتلت</button><button class="btn" data-a="tab" data-v="hala">عالم هالة</button><button class="btn tq" data-a="tab" data-v="wx">الطقس</button></div><details open><summary>محوّل اليورو ⇄ الدينار البحريني</summary><div class="pad">${fxLine()}<div style="margin:10px 0 4px">EUR</div><input type="number" inputmode="decimal" id="eur" value="100"><div style="margin:10px 0 4px">BHD</div><input type="number" inputmode="decimal" id="bhd" value="${FX?bhd(100):''}"></div></details>
+ <h2>قائمة التجهيز</h2>${pk}
+ <details><summary>تنبيهات الأعياد (تحقق قبل الروحة)</summary>${HOLIDAYS.map(h=>`<div class="warn"><b>${h[0]}</b>: ${h[1]}</div>`).join('')}<div class="mut" style="padding-bottom:8px">هذي ملاحظات عامة مو جدول رسمي. تأكد من ساعات كل موقع.</div></details>
+ <details><summary>بطاقة الأكل الحلال (عربي / يوناني)</summary>${GREEK.map(g=>`<div>${g[0]}</div><div class="gr">${g[1]}</div>`).join('')}<div class="warn">الجيروس السياحي أحياناً يخلط خنزير ودجاج على نفس السيخ. الأسماك والخضار أأمن، واسأل دائماً عن اللحم الحلال.</div></details>
+ <details><summary>نسخة احتياطية</summary><div class="row pad"><button class="btn gd" data-a="export">تصدير JSON</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label></div></details>
+ <div class="mut" style="text-align:center">الطقس: Open-Meteo · الأسعار: ${FX?esc(FX.src):'—'} · الصور: Wikipedia</div>`}
+/* ---------- shopping ---------- */
+function shop(){return back+`<div class="warn">تأكد من مواعيد ٢٥–٢٦ ديسمبر و١ يناير قبل الروحة لأي مول أو آوتلت. المواعيد أدناه كما نُشرت بتاريخ ${V}.</div>`+OUTLETS.map(o=>{const p=o.pid?find('p',o.pid):OUTX.find(x=>x.id==o.id),c=ll(p);
+ return `<div class="card"><div class="pad"><div class="en">${esc(o.en)}</div><h3>${esc(o.ar)}</h3><span class="tag n">${AREAS[o.area]}</span><span class="tag g">${esc(o.lab)}</span>
+ <p style="margin:6px 0">${esc(o.d)}</p>${o.what?`<div><b>فيه:</b> ${esc(o.what)}</div>`:''}<div class="mut" style="margin-top:4px">المواعيد: ${esc(o.hours)}</div>
+ <div class="warn">تأكد من مواعيد ٢٥–٢٦ ديسمبر و١ يناير</div><div class="src">المصدر: <a href="${o.src}" target="_blank" rel="noopener">${esc(o.lab)}</a></div>${links(pq(p),o.en+' '+o.town,c)}
+ <div class="row" style="margin-top:8px"><button class="btn sm" data-a="add" data-k="p" data-id="${o.pid||o.id}">+ أضف ليوم</button></div></div></div>`}).join('')
+ +`<div class="card"><div class="pad"><h3>استرداد الضريبة (Tax Free)</h3><p style="margin:6px 0">${esc(VAT.txt)}</p><div class="src"><a href="${VAT.src}" target="_blank" rel="noopener">Athens Tourism</a> · <a href="${VAT.aade}" target="_blank" rel="noopener">AADE</a></div></div></div>
+ <div class="mut">ما لقينا آوتلت أو مول مؤكد التشغيل بخلكيدا/إيفيا فما أضفناه.</div>`}
+/* ---------- map (Leaflet, loaded lazily) ---------- */
+const MCOL={b:'#e8a317',l:'#2e9e5b',d:'#c0392b',c:'#8e5bb5',s:'#8e5bb5'};
+const M={on:{p:1,r:1,s:1,k:1},area:dayOf(curDay()).area};
+const MVIEW={ch:[38.4636,23.597,12],tr:[39.62,21.7,10],at:[37.98,23.76,11],ar:[38.5,22.6,11]};
+let MAP=null,MLAY={},MEL=null,LEAF=null;
+const mapView=()=>`<div class="chips">${[['p','الأماكن'],['r','المطاعم'],['s','التسوق/Outlet'],['k','اختياراتي']].map(([v,l])=>`<button class="chip ${M.on[v]?'on':''}" data-a="mlay" data-v="${v}">${l}</button>`).join('')}</div>
+ <div class="chips">${Object.entries(AREAS).map(([v,l])=>`<button class="chip ${M.area==v?'on':''}" data-a="marea" data-v="${v}">${v=='tr'?'تريكالا/ميتيورا':l}</button>`).join('')}<button class="chip" data-a="locate">موقعي</button></div>
+ <div class="leg">${Object.entries({b:'ريوق',l:'غدا',d:'عشا',c:'قهوة/حلا'}).map(([k,l])=>`<span><i style="background:${MCOL[k]}"></i>${l}</span>`).join('')}<span><i style="background:#1f6fb2"></i>مكان</span><span><i style="background:#c9a24a"></i>تسوق</span><span><i style="background:#d81b60"></i>اختياراتي</span></div><div id="mapslot"></div>`;
+function loadLeaflet(){return LEAF||(LEAF=new Promise((ok,no)=>{const l=document.createElement('link');l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l);const s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=ok;s.onerror=()=>{LEAF=null;no()};document.head.appendChild(s)}))}
+const mpop=(o,k,type)=>{const c=ll(o),q=k=='r'?o.q:pq(o);return `<div class="pop"><b>${esc(o.ar||o.en)}</b><div class="mut" style="direction:ltr;text-align:right">${esc(o.en)}</div><div class="mut">${type}</div>
+ <div class="row" style="margin-top:6px"><a class="btn b2 sm" target="_blank" rel="noopener" href="${maps(q,c)}">Google Maps</a><a class="btn tq sm" target="_blank" rel="noopener" href="${waze(q,c)}">Waze</a><a class="btn ln sm" target="_blank" rel="noopener" href="${yt(o.en+' '+o.town)}">YouTube</a><button class="btn sm" data-a="add" data-k="${k}" data-id="${o.id}" data-slot="l">+ أضف ليوم</button></div></div>`};
+function drawMap(){if(!MAP)return;const L=window.L;Object.values(MLAY).forEach(g=>MAP.removeLayer(g));MLAY={};
+ const dot=(o,col,r)=>L.circleMarker([o.lat,o.lon],{radius:r||7,color:'#fff',weight:1.5,fillColor:col,fillOpacity:.95});
+ const sh=new Set(OUTLETS.map(o=>o.pid||o.id)),g=()=>L.layerGroup();
+ if(M.on.p){MLAY.p=g();[...P,...KIDS_EXTRA].filter(p=>p.lat!=null&&!sh.has(p.id)).forEach(p=>dot(p,'#1f6fb2').bindPopup(mpop(p,'p',AREAS[p.area]+' · '+(p.io=='i'?'داخلي':'خارجي'))).addTo(MLAY.p));MLAY.p.addTo(MAP)}
+ if(M.on.r){MLAY.r=g();R.filter(r=>r.lat!=null).forEach(r=>{const m=['b','l','d','c','s'].find(x=>r.meals.includes(x));dot(r,MCOL[m],6).bindPopup(mpop(r,'r','مطعم · '+r.cuisine+' · '+r.meals.map(x=>MEALS[x]).join('، ')+(isOSM(r)?' · OSM':''))).addTo(MLAY.r)});MLAY.r.addTo(MAP)}
+ if(M.on.s){MLAY.s=g();OUTLETS.forEach(o=>{const p=o.pid?find('p',o.pid):OUTX.find(x=>x.id==o.id);if(p&&p.lat!=null)dot(p,'#c9a24a',9).bindPopup(mpop(p,'p','تسوق · '+o.ar)).addTo(MLAY.s)});MLAY.s.addTo(MAP)}
+ if(M.on.k){MLAY.k=g();Object.entries(S.plan).forEach(([d,a])=>a.forEach(it=>{const p=find('p',it.id);if(p&&p.lat!=null)L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',html:`<div class="pin">${AR(+d.slice(8))}</div>`,iconSize:[24,24]})}).bindPopup(mpop(p,'p','في جدولك: '+dlabel(d))).addTo(MLAY.k)}));
+  Object.entries(S.meals).forEach(([d,a])=>a.forEach(m=>{const r=find('r',m.id);if(r&&r.lat!=null)L.marker([r.lat,r.lon],{icon:L.divIcon({className:'',html:`<div class="pin">${AR(+d.slice(8))}</div>`,iconSize:[24,24]})}).bindPopup(mpop(r,'r',MEALS[m.slot]+' · '+dlabel(d))).addTo(MLAY.k)}));MLAY.k.addTo(MAP)}}
+function mapGo(a){M.area=a;const v=MVIEW[a];if(MAP)MAP.setView([v[0],v[1]],v[2]);document.querySelectorAll('[data-a=marea]').forEach(b=>b.classList.toggle('on',b.dataset.v==a))}
+async function initMap(){const slot=$('#mapslot');if(!slot)return;
+ try{await loadLeaflet()}catch(e){slot.innerHTML='<div class="warn">تعذر تحميل الخريطة. تأكد من الإنترنت.</div>';return}
+ if(!$('#mapslot'))return;const L=window.L;
+ if(!MEL){MEL=document.createElement('div');MEL.className='mapbox';MEL.id='map'}
+ slot.appendChild(MEL);
+ if(!MAP){const v=MVIEW[M.area];MAP=L.map(MEL,{zoomControl:true}).setView([v[0],v[1]],v[2]);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(MAP)}
+ MAP.invalidateSize();drawMap()}
+function locate(){if(!navigator.geolocation||!MAP){toast('الموقع غير متاح');return}
+ navigator.geolocation.getCurrentPosition(p=>{const L=window.L;if(MLAY.me)MAP.removeLayer(MLAY.me);MLAY.me=L.circleMarker([p.coords.latitude,p.coords.longitude],{radius:9,color:'#fff',weight:2,fillColor:'#2196f3',fillOpacity:1}).addTo(MAP);MAP.setView([p.coords.latitude,p.coords.longitude],14)},()=>toast('ما قدرنا نحدد موقعك'),{timeout:10000})}
+const VIEWS={home,places,food,hala,wx:wxView,plan,more,map:mapView,shop};
+function render(keep){const y=scrollY;$('#view').innerHTML=VIEWS[tab]();if(tab=='map')initMap();document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v==tab||(b.dataset.v=='more'&&SUBTABS.includes(tab))));
+ document.querySelectorAll('.ph[data-wiki]').forEach(e=>iob.observe(e));if(keep)scrollTo(0,y);
+ if(tab=='home'){const k=locOf(curDay()),cd=curDay();wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),d=o.j.daily,i=d.time.indexOf(cd),h=$('#hw');if(h)h.innerHTML=i>=0?`<b>${l.ar}</b>: ${esc(WC(d.weather_code[i]))} · الآن ${AR(Math.round(o.j.current.temperature_2m))}° (إحساس ${AR(Math.round(o.j.current.apparent_temperature))}°) · عظمى ${AR(Math.round(d.temperature_2m_max[i]))}° / صغرى ${AR(Math.round(d.temperature_2m_min[i]))}° · مطر ${AR(d.precipitation_probability_max[i])}٪`+cloth(o.j.current.apparent_temperature,d.snowfall_sum[i]>0):`<span class="tag g">تقدير مناخي — مو توقع مؤكد</span><br>الآن بـ${l.ar}: ${AR(Math.round(o.j.current.temperature_2m))}°`}).catch(()=>{$('#hw')&&($('#hw').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}
+ if(tab=='wx'){const k=wxSel;wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),b=$('#wbox');if(b&&k==wxSel)b.innerHTML=curCard(o,l)+'<h2>الساعات القادمة</h2>'+hourly(o)+'<h2>أيام الرحلة (١٩ يوم)</h2>'+tripStrip(o)+'<div class="src">توقعات Open-Meteo تغطي ١٦ يوم فقط. بعدها تقدير مناخي بدون أرقام.</div>'}).catch(()=>{$('#wbox')&&($('#wbox').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}}
+/* ---------- sheet ---------- */
+function openSheet(h){$('#sheetc').innerHTML=h;$('#sheet').classList.add('on')}
+const closeSheet=()=>$('#sheet').classList.remove('on');
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',1800)}
+let pend=null;
+function pickDay(){const p=find(pend.k,pend.id);openSheet(`<h3>${esc(p.ar||p.en)}</h3>${pend.k=='r'?`<div class="chips">${Object.entries(MEALS).map(([m,l])=>`<button class="chip ${pend.slot==m?'on':''}" data-a="slot" data-v="${m}">${l}</button>`).join('')}</div>`:''}<div class="mut">اختر اليوم</div>`+DAYS.map(x=>`<button class="btn ${x.area==p.area?'':'ln'}" style="width:100%;margin:4px 0;justify-content:space-between" data-a="pick" data-d="${x.date}"><span>${dlabel(x.date)}</span><span>${AREAS[x.area]}</span></button>`).join('')+'<button class="btn ln" style="width:100%;margin-top:8px" data-a="close">إغلاق</button>')}
+function addDayPicker(d){const B=(a,id,t)=>`<button class="btn ln" style="width:100%;margin:3px 0;justify-content:flex-start" data-a="${a}" data-d="${d}" data-id="${id}">${esc(t)}</button>`;
+ openSheet(`<h3>${dlabel(d)}</h3><div class="mut">أضف مكان:</div>`+[...P,...KIDS_EXTRA,...OUTX].map(p=>B('pickp',p.id,p.ar)).join('')+`<div class="mut" style="margin-top:8px">أو مطعم:</div>`+R.map(r=>B('pickr',r.id,r.en)).join('')+'<button class="btn" style="width:100%;margin-top:8px" data-a="close">إغلاق</button>')}
+/* ---------- events ---------- */
+function addTo(k,id,d,slot){if(k=='p')(S.plan[d]=S.plan[d]||[]).push({id,done:0});else(S.meals[d]=S.meals[d]||[]).push({id,slot,done:0});save();toast('تمت الإضافة')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v,d=b.dataset.d,i=+b.dataset.i,id=b.dataset.id;
+ if(a=='close'){closeSheet();return}
+ if(a=='tab'){tab=v;render();scrollTo(0,0);return}
+ if(a=='farea')F.area=v;else if(a=='ftag')F.tags=F.tags.includes(v)?F.tags.filter(t=>t!=v):[...F.tags,v];
+ else if(a=='frarea'){F.rarea=v;F.lim=20}else if(a=='fmeal'){F.meal=v;F.lim=20}else if(a=='fhalal'){F.halal=v;F.lim=20}else if(a=='rmore')F.lim+=30;
+ else if(a=='marea'){mapGo(v);return}else if(a=='mlay'){M.on[v]=!M.on[v];}else if(a=='locate'){locate();return}else if(a=='wloc')wxSel=v;
+ else if(a=='add'){pend={k:b.dataset.k,id:isNaN(id)?id:+id,slot:b.dataset.slot||'l'};pickDay();return}
+ else if(a=='slot'){pend.slot=v;pickDay();return}
+ else if(a=='pick'){addTo(pend.k,pend.id,d,pend.slot);closeSheet();return}
+ else if(a=='addday'){addDayPicker(d);return}
+ else if(a=='pickp'){addTo('p',isNaN(id)?id:+id,d);closeSheet();if(tab=='plan'||tab=='home')render(1);return}
+ else if(a=='pickr'){openSheet(`<h3>الوجبة</h3><div class="row">${Object.entries(MEALS).map(([m,l])=>`<button class="btn" data-a="mealgo" data-v="${m}" data-d="${d}" data-id="${id}">${l}</button>`).join('')}</div>`);return}
+ else if(a=='mealgo'){addTo('r',id,d,v);closeSheet();if(tab=='plan'||tab=='home')render(1);return}
+ else if(a=='done'){S.plan[d][i].done^=1;save()}
+ else if(a=='del'){S.plan[d].splice(i,1);save()}
+ else if(a=='mdone'){S.meals[d][i].done^=1;save()}
+ else if(a=='mdel'){S.meals[d].splice(i,1);save()}
+ else if(a=='pack'){S.pack[b.dataset.k]=b.checked?1:0;save();return}
+ else if(a=='export'){const u=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='escape-greece-2026-backup.json';l.click();return}
+ else if(a=='reset'){if(confirm('إرجاع الخطة للاقتراحات؟ ستُحذف تعديلاتك على الأماكن والوجبات.')){S.plan=fresh().plan;S.meals={};save()}}
+ render(1)});
+document.addEventListener('change',e=>{if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{}};save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
+document.addEventListener('input',e=>{if(e.target.id=='eur'&&FX)$('#bhd').value=bhd(+e.target.value||0);if(e.target.id=='bhd'&&FX)$('#eur').value=((+e.target.value||0)/FX.rate).toFixed(2)});
+$('#sheet').addEventListener('click',e=>{if(e.target.id=='sheet')closeSheet()});
+render();loadFX();
+</script>
+</body>
+</html>
