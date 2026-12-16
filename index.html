@@ -90,7 +90,7 @@ h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
 <div id="sheet"><div id="sheetc"></div></div>
 <div id="lb"></div>
 <div id="toast"></div>
-<script src="data.js?v=20261217b"></script>
+<script src="data.js?v=20261217c"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -442,6 +442,12 @@ $('#sheet').addEventListener('click',e=>{if(e.target.id=='sheet')closeSheet()});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'){$('#lb').classList.remove('on');$('#lb').innerHTML='';closeSheet()}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)return;let old=0;const was=VD;VD=curDay();if(was!=VD&&D==was)D=VD;if(Date.now()-WXT>6e5){Object.keys(WX).forEach(k=>delete WX[k]);WXALL=null;WXT=Date.now();old=1}if((old||was!=VD)&&(tab=='home'||tab=='wx')&&!$('#sheet').classList.contains('on'))render(1)});
 let WXT=Date.now(),VD=curDay();
+/* self-update: a phone can keep an old cached page for days. If index.html now names a newer data.js?v=, reload once.
+   Not offline, not twice for the same version, not while a sheet/photo is open or a field is focused. Saved choices (localStorage) are untouched. */
+(()=>{const RV=(document.querySelector('script[src^="data.js"]').getAttribute('src').match(/v=(\w+)/)||[])[1];let T=0;
+async function chk(){if(!/^https?:/.test(location.protocol)||Date.now()-T<18e4)return;T=Date.now();try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const v=((await r.text()).match(/data\.js\?v=(\w+)/)||[])[1];if(!v||v==RV||sessionStorage.getItem('esc26_upd')==v)return;
+ const a=document.activeElement;if($('#sheet').classList.contains('on')||$('#lb').classList.contains('on')||(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return;sessionStorage.setItem('esc26_upd',v);location.replace(location.pathname+'?u='+v)}catch(e){}}
+setTimeout(chk,3000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()})})();
 upgrade(NEW);render();loadFX();
 </script>
 </body>
