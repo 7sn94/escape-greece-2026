@@ -47,6 +47,30 @@ details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-b
 .gr{direction:ltr;text-align:left;font-weight:700;color:var(--navy);background:#f2f6fa;border-radius:10px;padding:8px;margin:2px 0 8px}
 .mapbox{height:calc(100vh - 300px);min-height:340px;border-radius:16px;border:1px solid var(--line);overflow:hidden;direction:ltr}.leg{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--mut);margin:4px 2px 8px}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:3px;vertical-align:middle}.pin{background:#d81b60;color:#fff;border-radius:50%;width:24px;height:24px;line-height:24px;text-align:center;font:700 11px sans-serif;border:2px solid #fff;box-shadow:0 1px 4px #0006}.pop{direction:rtl;text-align:right;min-width:190px}.pop .btn{min-height:34px;font-size:12px;padding:2px 8px}
 .src{font-size:11px;color:var(--mut)}.src a{color:var(--blue)}
+h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
+.days{display:flex;gap:8px;overflow-x:auto;margin:0 -12px 12px;padding:2px 12px 4px;scrollbar-width:none}
+.days button{flex:none;width:68px;border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:8px 2px;font:600 12px inherit;font-family:inherit;color:var(--mut);display:flex;flex-direction:column;align-items:center;cursor:pointer}
+.days b{font-size:24px;line-height:1.15;color:var(--navy)}.days em{font:700 15px inherit;font-family:inherit;color:var(--navy);display:block}.days .past{opacity:.5}.dw{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.days .on{background:var(--navy);border-color:var(--navy);color:#fff;opacity:1}.days .on b,.days .on em{color:#fff}
+.dayt,.prow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.prow h2{margin:0}
+.wi{display:block}.wx{color:#fff;border-radius:24px;padding:14px 16px 12px;margin-bottom:12px;background:linear-gradient(160deg,#2f7fc4,#16508c)}
+.wx.sun{background:linear-gradient(160deg,#2a8fe0,#1563ad)}.wx.moon{background:linear-gradient(160deg,#1c2f63,#0b1a3d)}.wx.cloud,.wx.fog{background:linear-gradient(160deg,#5f7d9c,#36506d)}.wx.rain,.wx.storm{background:linear-gradient(160deg,#42607f,#1f3550)}.wx.snow{background:linear-gradient(160deg,#4f86b8,#2a5684)}
+.wload{min-height:250px;display:flex;align-items:center;justify-content:center}.wrow{display:flex;align-items:center;justify-content:space-between}.wt{text-align:center;flex:1}.wt b{display:block;font-size:92px;line-height:1;font-weight:800}.wt span{font-size:20px;font-weight:700}.wt.est b{font-size:30px;line-height:1.3}
+.wl{font-size:16px;margin-top:6px}.wm{display:flex;gap:16px;flex-wrap:wrap;font-size:15px;margin-top:4px}.wm b{font-size:18px}
+.hrs{display:flex;gap:6px;overflow-x:auto;margin-top:10px;scrollbar-width:none}.hrs>div{flex:none;width:58px;text-align:center;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:2px}.hrs b{font-size:18px}.wup{font-size:12px;opacity:.85;margin-top:8px}
+.bookbar{width:100%;display:flex;align-items:center;gap:10px;background:#fbe5e1;color:#8a2a1c;border:0;border-radius:16px;min-height:56px;padding:8px 14px;font:700 16px inherit;font-family:inherit;margin-bottom:12px;cursor:pointer}.bookbar b{font-size:26px}.bookbar span:nth-child(2){flex:1;text-align:right}
+.trans{background:#e3ebf5;color:#1f4f82;border-radius:14px;padding:12px 14px;font-weight:700;margin-bottom:10px}
+.prog{background:#fff;border:1.5px solid var(--line);border-radius:18px;margin-bottom:10px;overflow:hidden}.prog.pinned{border-color:var(--gold);background:#fffaf0}.prog.done{opacity:.6}
+.ptop{display:flex;align-items:center;gap:10px;padding:10px 10px 4px}.th,.th .ph,.gl{width:62px;height:62px;border-radius:14px;overflow:hidden;flex:none}.th .ph span,.th .cr{display:none}.gl{display:flex;align-items:center;justify-content:center;background:#e3ebf5;color:#1f4f82}.gl.r{background:#e4f1ef;color:#1e6b64}.gl svg,.th .ph svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pt{flex:1;min-width:0;background:0;border:0;text-align:right;padding:4px 0;font-family:inherit;color:var(--ink);cursor:pointer}.pt b{display:block;font-size:17px;line-height:1.3}.pt small,.en2{display:block;font-size:13px;color:var(--mut);overflow-wrap:anywhere}.kind{font-size:13px;font-weight:700;color:var(--blue)}
+.tm{flex:none;width:88px;min-height:44px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font:700 16px inherit;font-family:inherit;font-size:16px;letter-spacing:-.3px;color:var(--navy);text-align:center;direction:ltr;padding:0 2px}.tm::-webkit-calendar-picker-indicator{display:none}
+.tagsr{display:flex;flex-wrap:wrap;gap:6px;padding:4px 10px 8px}.bt{font-size:13px;font-weight:700;padding:3px 10px;border-radius:10px;background:#eef1f5;color:#4c5a6e}.bt.b2,.bt.hp{background:#fbe5e1;color:#a03225}.bt.b1,.bt.hu{background:#f5ecd3;color:#7a5c10}.bt.ok,.bt.b0,.bt.hs,.bt.hv{background:#e4f1ef;color:#1e6b64}
+.acts{display:flex;border-top:1px solid var(--line)}.acts>*{flex:1;min-height:48px;background:0;border:0;border-inline-start:1px solid var(--line);font:700 14px inherit;font-family:inherit;color:var(--navy);display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer;padding:0 2px;white-space:nowrap}.acts>:first-child{border:0;flex:1.35}.acts .on{background:var(--gold);color:#241a02}.acts .rm{color:#a03225}
+.empty{display:flex;gap:8px;margin-bottom:10px}.empty>*{flex:1;min-height:52px;border:1.5px dashed #b8c3d1;border-radius:16px;background:0;font:700 15px inherit;font-family:inherit;color:var(--blue);display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.bigb{width:100%;min-height:54px;font-size:17px}.btn,.chip,nav button{font-family:inherit}
+.own{display:flex;gap:8px;margin:4px 0 10px}.own input{flex:1;min-width:0;min-height:48px;border:1.5px solid var(--line);border-radius:12px;padding:0 12px;font:16px inherit;font-family:inherit}.own .btn{flex:none}
+.opt{display:block;width:100%;text-align:right;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;font-family:inherit;color:var(--ink);cursor:pointer}.opt b{font-size:16px;display:block}.opt small{color:var(--mut);font-size:13px;display:block}.opt i{font-style:normal;font-size:12px;font-weight:700;display:inline-block;background:#e4f1ef;color:#1e6b64;border-radius:8px;padding:1px 8px;margin:4px 0 0 4px}.opt i.bad{background:#fbe5e1;color:#a03225}
+#toast button{background:var(--gold);color:#241a02;border:0;border-radius:10px;min-height:36px;padding:0 14px;font:700 14px inherit;font-family:inherit;margin-inline-start:8px}
 </style>
 </head>
 <body>
@@ -55,7 +79,7 @@ details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-b
 <nav id="nav"></nav>
 <div id="sheet"><div id="sheetc"></div></div>
 <div id="toast"></div>
-<script src="data.js"></script>
+<script src="data.js?v=20261216"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -63,7 +87,7 @@ const enc=encodeURIComponent, KEY='escape_gr26_v1';
 const AR=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
 /* ---------- state (one versioned key) ---------- */
 function fresh(){const plan={};Object.keys(SEED).forEach(d=>plan[d]=SEED[d].map(id=>({id,done:0,s:1})));return{v:1,plan,meals:{},pack:{}}}
-let S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)return s}catch(e){}return fresh()})();
+let NEW=0,S=(()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1)return s}catch(e){}NEW=1;return fresh()})();
 const save=()=>localStorage.setItem(KEY,JSON.stringify(S));
 /* ---------- days ---------- */
 const DAYS=[];LEGS.forEach(([a,b,ar])=>{for(let t=Date.parse(a+'T12:00Z');t<=Date.parse(b+'T12:00Z');t+=864e5)DAYS.push({date:new Date(t).toISOString().slice(0,10),area:ar})});
@@ -94,12 +118,15 @@ const priceH=p=>p?`<div class="warn" style="background:#eef6f5;border-color:#bcd
 const fxLine=()=>FX?`1 EUR = <b>${FX.rate.toFixed(4)}</b> BHD<br><span class="mut">المصدر: ${esc(FX.src)} · تاريخ السعر: ${esc(FX.asof)} · جُلب: ${new Date(FX.t).toLocaleString('ar-BH')}${FX.live?'':' · (محفوظ - بدون إنترنت)'}</span>`:'<span class="mut">جاري جلب السعر… (غير متوفر حالياً)</span>';
 /* ---------- weather ---------- */
 const WX={};
-const WC=c=>c==0?'صافي':c<=3?'غائم جزئياً':c<=48?'ضباب':c<=57?'رذاذ':c<=67?'مطر':c<=77?'ثلج':c<=82?'زخات مطر':c<=86?'زخات ثلج':'عاصفة رعدية';
-function wx(k){return WX[k]||(WX[k]=(async()=>{
- const l=LOCS.find(x=>x.k==k),ck='esc26_wx_'+k;
- try{const u=`https://api.open-meteo.com/v1/forecast?latitude=${l.lat}&longitude=${l.lon}&current=temperature_2m,apparent_temperature,precipitation,snowfall,wind_speed_10m,weather_code&hourly=temperature_2m,apparent_temperature,precipitation_probability,snowfall,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_min,precipitation_sum,precipitation_probability_max,snowfall_sum,wind_speed_10m_max,sunrise,sunset&timezone=Europe%2FAthens&forecast_days=16`;
-  const r=await fetch(u);if(!r.ok)throw 0;const o={t:Date.now(),j:await r.json()};localStorage.setItem(ck,JSON.stringify(o));return o}
- catch(e){delete WX[k];const c=localStorage.getItem(ck);if(c){const o=JSON.parse(c);o.stale=1;return o}throw e}})())}
+const WC=c=>c==0?'صافي':c<=2?'غائم جزئياً':c==3?'غائم':c<=48?'ضباب':c<=57?'رذاذ':c<=67?'مطر':c<=77?'ثلج':c<=82?'زخات مطر':c<=86?'زخات ثلج':'عاصفة رعدية';
+/* one request for all areas; a copy newer than 10 min is reused, an older one is the offline fallback */
+let WXALL=null;
+const wxCache=k=>{try{return JSON.parse(localStorage.getItem('esc26_wx_'+k))}catch(e){return null}};
+function wxFetch(){return WXALL||(WXALL=(async()=>{
+ const u=`https://api.open-meteo.com/v1/forecast?latitude=${LOCS.map(l=>l.lat)}&longitude=${LOCS.map(l=>l.lon)}&current=temperature_2m,apparent_temperature,weather_code,is_day&hourly=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,apparent_temperature_min,precipitation_probability_max,snowfall_sum&timezone=Europe%2FAthens&forecast_days=16`;
+ for(let n=0;;n++){try{const r=await fetch(u);if(!r.ok)throw 0;const a=await r.json(),t=Date.now();LOCS.forEach((l,i)=>{try{localStorage.setItem('esc26_wx_'+l.k,JSON.stringify({t,j:a[i]}))}catch(e){}});return Object.fromEntries(LOCS.map((l,i)=>[l.k,{t,j:a[i]}]))}catch(e){if(n>1){setTimeout(()=>{WXALL=null},3e4);throw e}await new Promise(z=>setTimeout(z,2500))}}})())}
+function wx(k){return WX[k]||(WX[k]=(async()=>{const c=wxCache(k),good=c&&c.j&&c.j.current&&c.j.current.is_day!=null;if(good&&Date.now()-c.t<6e5)return c;
+ try{return(await wxFetch())[k]}catch(e){delete WX[k];if(good){c.stale=1;return c}throw e}})())}
 function cloth(fl,snow){
  const b=snow||fl<0?4:fl<5?3:fl<10?2:fl<=15?1:0;
  const T=[['قميص/بلوزة خفيفة وجاكيت خفيف للمساء','جاكيت خفيف وبنطلون طويل','لبس خفيف وكنزة رقيقة'],
@@ -111,13 +138,8 @@ function cloth(fl,snow){
  return `<div class="pad"><b>اللبس المقترح</b> <span class="mut">(حسب الإحساس ${AR(Math.round(fl))}°)</span><div>محمد: ${T[0]}</div><div>الزوجة: ${T[1]}</div><div>هالة: ${T[2]}${extra}</div></div>`}
 const hr=t=>AR(t.slice(11,16));
 function curH(j){const i=j.hourly.time.findIndex(t=>t>=j.current.time.slice(0,13));return i<0?0:i}
-function curCard(o,l){const j=o.j,c=j.current,d=j.daily,snow=c.snowfall>0||d.snowfall_sum[0]>0;
- return `<div class="card"><div class="pad"><div class="row sp"><h3>${l.ar}</h3><span class="mut">${esc(WC(c.weather_code))}</span></div>
- <div class="row sp"><span style="font-size:40px;font-weight:800;color:var(--navy)">${AR(Math.round(c.temperature_2m))}°</span><span>الإحساس <b>${AR(Math.round(c.apparent_temperature))}°</b><br>العظمى ${AR(Math.round(d.temperature_2m_max[0]))}° · الصغرى ${AR(Math.round(d.temperature_2m_min[0]))}°</span></div>
- <div class="mut">مطر ${AR(d.precipitation_probability_max[0])}٪ (${AR(d.precipitation_sum[0])} مم) · ثلج ${AR(d.snowfall_sum[0])} سم · رياح ${AR(Math.round(c.wind_speed_10m))} كم/س · شروق ${hr(d.sunrise[0])} · غروب ${hr(d.sunset[0])}</div></div>${cloth(c.apparent_temperature,snow)}
- <div class="pad src">المصدر: Open-Meteo · آخر تحديث: ${new Date(o.t).toLocaleString('ar-BH')}${o.stale?' · (محفوظ - بدون إنترنت)':''}</div></div>`}
-function hourly(o){const j=o.j,i=curH(j);let h='';for(let k=i;k<i+24&&k<j.hourly.time.length;k++)h+=`<div>${hr(j.hourly.time[k])}<br><b>${AR(Math.round(j.hourly.temperature_2m[k]))}°</b><br>مطر ${AR(j.hourly.precipitation_probability[k]||0)}٪</div>`;return `<div class="strip">${h}</div>`}
-function tripStrip(o){const d=o.j.daily;return DAYS.map(x=>{const i=d.time.indexOf(x.date);return `<div class="day"><div class="row sp"><b>${dlabel(x.date)}</b><span class="mut">${AREAS[x.area]}</span></div>${i<0?'<span class="tag g">تقدير مناخي — مو توقع مؤكد</span>':`${esc(WC(d.weather_code[i]))} · ${AR(Math.round(d.temperature_2m_max[i]))}° / ${AR(Math.round(d.temperature_2m_min[i]))}° · مطر ${AR(d.precipitation_probability_max[i])}٪ · ثلج ${AR(d.snowfall_sum[i])} سم`}</div>`}).join('')}
+const curCard=(o,l)=>heroWx(o,todayStr(),l.k);
+function tripStrip(o){const d=o.j.daily;return d.time.map((t,i)=>`<div class="day"><div class="row sp"><b>${dlabel(t)}</b><span class="row" style="align-items:center">${ico(WT(d.weather_code[i]),40)}<b style="font-size:24px">${R0(d.temperature_2m_max[i])}°</b><span class="mut" style="font-size:15px">${R0(d.temperature_2m_min[i])}°</span></span></div><div class="mut">${WN[WT(d.weather_code[i])]} · مطر ${AR(d.precipitation_probability_max[i]||0)}٪</div></div>`).join('')}
 /* ---------- photos (Wikipedia REST, lazy) ---------- */
 const IMG=(()=>{try{return JSON.parse(localStorage.getItem('esc26_img'))||{}}catch(e){return{}}})();
 const iob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){iob.unobserve(e.target);loadImg(e.target)}}),{rootMargin:'250px'});
@@ -143,21 +165,126 @@ function restCard(r){const o=isOSM(r),[n0,w]=r.note.split(' · الموقع: ');
 const chips=(arr,on,a)=>`<div class="chips">${arr.map(([v,l])=>`<button class="chip ${on(v)?'on':''}" data-a="${a}" data-v="${v}">${l}</button>`).join('')}</div>`;
 const find=(k,id)=>k=='r'?R.find(r=>r.id==id):[...P,...KIDS_EXTRA,...OUTX].find(p=>p.id==id);
 /* ---------- views ---------- */
-const TABS=[['home','الرئيسية','M3 11l9-8 9 8v10h-6v-6H9v6H3z'],['places','الأماكن','M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4'],['food','المطاعم','M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10'],['map','الخريطة','M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14'],['plan','جدولي','M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['more','المزيد','M5 12h.01M12 12h.01M19 12h.01']];
-const SUBTABS=['hala','wx','shop'];
+const TABS=[['home','جدولي','M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['places','الأماكن','M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4'],['food','المطاعم','M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10'],['map','الخريطة','M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14'],['book','الحجوزات','M3 7h18v4a2 2 0 000 4v4H3v-4a2 2 0 000-4zM14 7v12'],['more','المزيد','M5 12h.01M12 12h.01M19 12h.01']];
+const SUBTABS=['hala','wx','shop','plan'];
 let tab='home',wxSel=null;
 $('#nav').innerHTML=TABS.map(t=>`<button data-a="tab" data-v="${t[0]}"><svg viewBox="0 0 24 24"><path d="${t[2]}"/></svg>${t[1]}</button>`).join('');
-function planBlock(d){const pl=(S.plan[d]||[]).map((it,i)=>({it,i,p:find('p',it.id)})).filter(x=>x.p),ml=S.meals[d]||[];
- const rows=pl.map(({it,i,p})=>`<div class="it ${it.done?'done':''}"><input type="checkbox" ${it.done?'checked':''} data-a="done" data-d="${d}" data-i="${i}"><span class="t">${esc(p.ar)} <span class="mut">${esc(p.en)}</span>${it.s?' <span class="tag g">اقتراح</span>':''}</span><a class="btn sm ln" target="_blank" rel="noopener" href="${maps(pq(p),ll(p))}">خريطة</a><button class="x" data-a="del" data-d="${d}" data-i="${i}" aria-label="حذف">×</button></div>`).join('');
- const mr=ml.map((m,i)=>{const r=find('r',m.id);return r?`<div class="it ${m.done?'done':''}"><input type="checkbox" ${m.done?'checked':''} data-a="mdone" data-d="${d}" data-i="${i}"><span class="t"><span class="tag">${MEALS[m.slot]}</span>${esc(r.en)}</span><a class="btn sm ln" target="_blank" rel="noopener" href="${maps(r.q,ll(r))}">خريطة</a><button class="x" data-a="mdel" data-d="${d}" data-i="${i}" aria-label="حذف">×</button></div>`:''}).join('');
- return (SEEDNOTE[d]?`<div class="warn">${esc(SEEDNOTE[d])}</div>`:'')+(rows||mr?rows+mr:'<div class="mut">ما في شي مضاف لليوم</div>')}
-function home(){const d=curDay(),before=todayStr()<DAYS[0].date,n=Math.ceil((Date.parse(DAYS[0].date+'T00:00:00+02:00')-Date.now())/864e5),x=dayOf(d),idx=DAYS.indexOf(x)+1;
- return `<div class="hero"><div style="color:#cfe0f3;font-size:12px">عائلة الشاعر · محمد، الزوجة، هالة</div>
- ${before?`<div class="big">${AR(n)}</div><div>يوم على الرحلة · تبدأ 15 ديسمبر</div>`:`<div class="big">${AR(idx)}/${AR(DAYS.length)}</div><div>يوم الرحلة · ${dlabel(d)}</div>`}
- <div style="margin-top:8px">${before?'أول يوم: ':'اليوم: '}<b>${AREAS[x.area]}</b></div></div>
- <div class="card"><div class="pad"><h3>${before?'طقس أول يوم':'طقس اليوم'}</h3><div id="hw" class="mut">جاري التحميل…</div></div></div>
- <div class="card"><div class="pad"><h3>خطة ${before?'أول يوم':'اليوم'} · ${dlabel(d)}</h3>${planBlock(d)}<div class="row" style="margin-top:8px"><button class="btn sm" data-a="tab" data-v="places">+ أماكن</button><button class="btn sm b2" data-a="tab" data-v="food">+ مطاعم</button></div></div></div>
- <div class="card"><div class="pad"><h3>سعر اليورو</h3>${fxLine()}</div></div>`}
+/* ---------- weather pictures ---------- */
+const WT=(c,day)=>c<=1?(day===0?'moon':'sun'):c==2?(day===0?'cloud':'part'):c==3?'cloud':c<=48?'fog':c<=67?'rain':c<=77?'snow':c<=82?'rain':c<=86?'snow':'storm';
+const CLD=(f,y=0)=>`<path transform="translate(0 ${y})" fill="${f}" d="M19 46a11 11 0 01-1-21.9A15 15 0 0146.500 21 12.500 12.500 0 0147 46z"/>`;
+const SUN=(x,y,r)=>`<g stroke="#f7a417" stroke-width="3.500" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path d="M${x} ${y-r-4}v-5" transform="rotate(${a} ${x} ${y})"/>`).join('')}</g><circle cx="${x}" cy="${y}" r="${r}" fill="#ffc933"/>`;
+const ICO={sun:SUN(32,32,14),moon:'<path fill="#f5dc8a" d="M40 8a25 25 0 1016 34A22 22 0 0140 8z"/>',part:SUN(42,21,9)+CLD('#fff',7),cloud:CLD('#b9c7d8',-5)+CLD('#eef3f9',5),
+ fog:CLD('#dfe6ee',-6)+'<path stroke="#b9c7d8" stroke-width="4" stroke-linecap="round" d="M12 48h40M18 56h28"/>',
+ rain:CLD('#cfdae6',-6)+'<path stroke="#3fa0f0" stroke-width="4" stroke-linecap="round" d="M21 46l-3 8M33 46l-3 8M45 46l-3 8"/>',
+ snow:CLD('#eef3f9',-6)+'<g fill="#8fd0ff"><circle cx="20" cy="48" r="3.500"/><circle cx="32" cy="55" r="3.500"/><circle cx="44" cy="48" r="3.500"/></g>',
+ storm:CLD('#9fb0c4',-6)+'<path fill="#ffc933" d="M34 38l-10 13h7l-3 11 12-15h-7z"/>'};
+const ico=(t,s)=>`<svg class="wi" width="${s}" height="${s}" viewBox="0 0 64 64" role="img" aria-label="${WN[t]}">${ICO[t]}</svg>`;
+const WN={sun:'شمس',moon:'صافي',part:'شمس وغيوم',cloud:'غيم',fog:'ضباب',rain:'مطر',snow:'ثلج',storm:'رعد ومطر'};
+const R0=n=>{const v=Math.round(n)||0;return v<0?'\u2066−'+AR(-v)+'\u2069':AR(v)};
+/* ---------- schedule engine ---------- */
+const TP=['10:00','14:30','17:30','20:45'],TM={b:'08:30',l:'13:00',c:'16:30',s:'16:30',d:'19:30'},SLOTS=['b','l','c','d'],SN={b:'ريوق',l:'غدا',c:'قهوة وحلا',s:'قهوة وحلا',d:'عشا'};
+const trans=d=>{const i=DAYS.findIndex(x=>x.date==d);return i>0&&DAYS[i-1].area!=DAYS[i].area?DAYS[i-1].area:null};
+const times=d=>d=='2026-12-27'?['11:00','15:00','17:30','20:45']:d=='2026-12-30'?['11:30','15:00','17:30','20:45']:trans(d)?['15:00','17:30','20:45']:TP;
+const ctr=a=>{const l=LOCS.find(x=>x.k==AREALOC[a]);return[l.lat,l.lon]};
+const GEOFB=[[/Eretria/,COORDS[5]],[/Steni/,COORDS[4]],[/Elati/,COORDS[18]],[/Kastraki/,COORDS[15]],[/Kalambaka/,[39.7054,21.6307]],[/Livadeia/,[38.436,22.875]],[/Livadi/,COORDS[45]],[/Kifisia/,[38.074,23.811]]];
+const geo=o=>ll(o)||(GEOFB.find(g=>g[0].test(o.town||''))||[])[1]||ctr(o.area);
+const km=(a,b)=>{const r=Math.PI/180,x=(b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),y=(b[0]-a[0])*r;return Math.hypot(x,y)*6371}; // straight line: used for sorting only, never shown as road distance
+const allP=()=>[...P,...KIDS_EXTRA,...OUTX];
+const obj=(k,it)=>it.x?{ar:it.x,en:'',town:'',area:'',custom:1}:find(k,it.id);
+const HOL=['2026-12-25','2026-12-26','2027-01-01'];
+const closed=(d,p)=>HOL.includes(d)&&(p.id===26||(p.io!='o'&&(p.tags||[]).includes('h'))||[22,32,33].includes(p.id));
+const nos=d=>(S.no=S.no||{})[d]||[];
+const startDay=()=>{const t=todayStr();return t<DAYS[0].date?DAYS[0].date:t};
+function usage(id,skip){let n=0;Object.entries(S.meals).forEach(([d,a])=>{if(d!=skip)a.forEach(m=>{if(m.id==id)n++})});return n}
+function rankP(d,skip){const a=dayOf(d).area,keep=(S.plan[d]||[]).map(i=>obj('p',i)).filter(p=>p&&!p.custom),an=keep.length?geo(keep[0]):ctr(a),else_=new Set();
+ DAYS.forEach(x=>{if(x.date!=d){(S.plan[x.date]||[]).forEach(i=>else_.add(i.id));if(x.date>=startDay())(SEED[x.date]||[]).forEach(i=>else_.add(i))}});
+ return allP().filter(p=>p.area==a&&!(skip||[]).includes(p.id)&&!keep.includes(p)).map(p=>({p,km:km(an,geo(p)),used:else_.has(p.id)})).sort((x,y)=>x.km-y.km)}
+function fillPlaces(d,avoid){const L=S.plan[d]=S.plan[d]||[],T=times(d),bad=p=>p.hala=='N'||closed(d,p)||nos(d).includes(p.id)||avoid.includes(p.id);
+ const put=p=>{const t=T.find(t=>!L.some(i=>i.t==t))||'20:45';L.push({id:p.id,done:0,s:1,t})};
+ for(const id of SEED[d]||[]){const p=find('p',id);if(L.length<2&&p&&!bad(p)&&!L.some(i=>i.id==id))put(p)}
+ const near=()=>rankP(d).filter(x=>!bad(x.p)&&x.km<=15);
+ while(L.length<2){const c=near().find(x=>!x.used);if(!c)break;put(c.p)}
+ if(!L.length){const c=near()[0];if(c)put(c.p)}}
+function rankR(d,slot){const tr=slot=='b'&&trans(d),a=tr||dayOf(d).area,pl=(S.plan[d]||[]).slice().sort((x,y)=>(x.t||'')<(y.t||'')?-1:1).map(i=>obj('p',i)).filter(p=>p&&!p.custom),
+ an=slot=='b'||slot=='d'||!pl.length?ctr(a):geo(slot=='l'?pl[0]:pl[pl.length-1]);
+ return R.filter(r=>r.area==a&&(slot=='c'||slot=='s'?r.meals.includes('c')||r.meals.includes('s'):r.meals.includes(slot))).map(r=>{const k=km(an,geo(r));return{p:r,km:k,sc:k+({v:-4,s:-2,p:60}[r.halal]||0)+usage(r.id,d)*8}}).sort((x,y)=>x.sc-y.sc)}
+function fillMeals(d,avoid){const L=S.meals[d]=S.meals[d]||[],kook=(S.plan[d]||[]).some(i=>i.id==30);
+ SLOTS.forEach(s=>{if(L.some(m=>m.slot==s||(s=='c'&&m.slot=='s'))||(s=='c'&&kook))return;
+  const c=rankR(d,s).find(x=>x.km<=15&&x.p.halal!='p'&&x.p.id!='r92'&&!nos(d).includes(x.p.id)&&!avoid.includes(x.p.id)&&!L.some(m=>m.id==x.p.id)&&!(x.p.id=='r3'&&kook));
+  if(c)L.push({id:c.p.id,slot:s,done:0,s:1,t:TM[s]})})}
+const keepIt=i=>i.pin||i.done;
+function autofill(d,avoid=[]){S.plan[d]=(S.plan[d]||[]).filter(keepIt);S.meals[d]=(S.meals[d]||[]).filter(keepIt);fillPlaces(d,avoid);fillMeals(d,avoid)}
+/* first run / upgrade: anything the family added by hand stays pinned, anything they deleted stays deleted */
+function upgrade(isNew){if(S.af)return;S.no=S.no||{};S.bk=S.bk||{};const t=todayStr();
+ DAYS.forEach(({date:d})=>{const L=S.plan[d]=S.plan[d]||[],M0=S.meals[d]=S.meals[d]||[];
+  L.forEach((i,n)=>{if(!i.s)i.pin=1;i.t=i.t||times(d)[Math.min(n,times(d).length-1)]});M0.forEach(m=>{m.pin=1;m.t=m.t||TM[m.slot]});
+  if(!isNew)(OLDSEED[d]||SEED[d]||[]).forEach(id=>{if(!L.some(i=>i.id==id))(S.no[d]=S.no[d]||[]).push(id)})});
+ DAYS.forEach(({date:d})=>{if(isNew||d>t)autofill(d);else if(d==t){if(!S.plan[d].length)fillPlaces(d,[]);fillMeals(d,[])}});
+ S.af=1;save()}
+const OLDSEED={'2026-12-21':[],'2026-12-20':[10],'2026-12-29':[26]};
+/* ---------- bookings ---------- */
+const wd=d=>new Date(d+'T12:00Z').getUTCDay();
+function bk(d,k,it){if(it.x)return{lv:0,t:''};
+ if(k=='p')return BOOK[it.id]||{lv:0,t:'ما يحتاج حجز'};
+ const md=d.slice(5);const hd=md=='12-25'||md=='01-01';if(hd&&'bcs'.includes(it.slot))return{lv:1,t:'يوم عيد: تأكد إنه فاتح قبل لا تروح'};if(hd||((md=='12-24'||md=='12-31')&&it.slot=='d'))return{lv:2,t:'يوم عيد: اتصل، تأكد إنه فاتح واحجز طاولة'};
+ if(it.slot=='d'&&(wd(d)==5||wd(d)==6))return{lv:1,t:'عشا نهاية الأسبوع: يفضّل تحجز طاولة'};return{lv:0,t:'غالباً بدون حجز'}}
+const bkey=(d,k,it)=>d+'|'+k+'|'+it.id;
+const bkTag=(d,k,it)=>{const b=bk(d,k,it);if(!b.t)return'';const ok=(S.bk||{})[bkey(d,k,it)];return ok&&b.lv?'<span class="bt ok">✓ محجوز</span>':`<span class="bt b${b.lv}">${b.lv==2?'يحتاج حجز قبل':b.lv==1?'تأكد أو احجز قبل':k=='r'?'غالباً بدون حجز':'ما يحتاج حجز'}</span>`};
+function bookings(){const o=[];DAYS.forEach(({date:d})=>{if(d<todayStr())return;items(d).forEach(x=>{const b=bk(d,x.k,x.it);if(b.lv)o.push({d,...x,b,ok:!!(S.bk||{})[bkey(d,x.k,x.it)]})})});return o}
+function book(){const L=bookings(),row=x=>`<div class="card"><div class="pad"><div class="mut">${dlabel(x.d)} · ${AR(x.it.t)}</div><h3 style="font-size:18px">${esc(x.o.ar||x.o.en)}</h3>${x.o.ar?`<div class="mut en2">${esc(x.o.en)}</div>`:''}<p style="margin:6px 0">${esc(x.b.t)}</p>
+ <div class="row">${x.b.u?`<a class="btn b2" target="_blank" rel="noopener" href="${x.b.u}">${x.b.ul||'الموقع'}</a>`:''}<a class="btn ln" target="_blank" rel="noopener" href="${maps(x.k=='r'?x.o.q:pq(x.o))}">الرقم في Google</a><button class="btn ${x.ok?'tq':'gd'}" data-a="booked" data-k="${esc(bkey(x.d,x.k,x.it))}">${x.ok?'✓ محجوز':'حجزته'}</button></div></div></div>`;
+ const sec=(t,a)=>a.length?`<h2>${t} (${AR(a.length)})</h2>`+a.map(row).join(''):'';
+ return '<div class="mut" style="margin-bottom:8px">مرتبة حسب التاريخ من جدولك. أي شي تغيّره في الجدول يتغيّر هني.</div>'+sec('لازم تحجز قبل',L.filter(x=>x.b.lv==2&&!x.ok))+sec('يفضّل تحجز أو تتأكد',L.filter(x=>x.b.lv==1&&!x.ok))+sec('خلصت منها',L.filter(x=>x.ok))+(L.length?'':'<div class="warn">ما في شي يحتاج حجز في جدولك.</div>')+'<div class="mut">باقي البرامج غالباً ما تحتاج حجز. الصفحة ما تحجز عنك، بس تذكّرك.</div>'}
+/* ---------- day schedule (home) ---------- */
+let D=curDay(),SNAP=null;const AV={};
+const snap=()=>{SNAP=JSON.stringify(S)};
+function undoToast(m){const t=$('#toast');t.innerHTML=esc(m)+' <button data-a="undo">تراجع</button>';t.style.display='block';clearTimeout(undoToast.h);undoToast.h=setTimeout(()=>t.style.display='none',6000)}
+function items(d){return[...(S.plan[d]||[]).map((it,i)=>({k:'p',i,it,o:obj('p',it)})),...(S.meals[d]||[]).map((it,i)=>({k:'r',i,it,o:obj('r',it)}))].filter(x=>x.o).map(x=>{if(!x.it.t)x.it.t=x.k=='r'?TM[x.it.slot]:'14:30';return x}).sort((a,b)=>a.it.t<b.it.t?-1:a.it.t>b.it.t?1:0)}
+const GL={b:'M4 9h13v5a5 5 0 01-5 5H9a5 5 0 01-5-5zM17 10h2a2 2 0 010 5h-2',l:TABS_FOOD(),p:'M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.800 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4'};
+function TABS_FOOD(){return'M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10'}
+function itemRow(d,x){const{k,i,it,o}=x,at=`data-d="${d}" data-k="${k}" data-i="${i}"`,c=k=='p'&&!it.x&&closed(d,o),g=k=='p'?'p':it.slot=='b'||it.slot=='c'||it.slot=='s'?'b':'l';
+ const pic=o.wiki?`<div class="ph" data-wiki="${esc(o.wiki)}" data-n="${esc(o.en)}"><svg viewBox="0 0 24 24"><path d="${GL.p}"/></svg><span><i></i></span></div>`:`<div class="gl ${k}"><svg viewBox="0 0 24 24"><path d="${GL[g]}"/></svg></div>`;
+ return `<div class="prog ${it.pin?'pinned':''} ${it.done?'done':''}"><div class="ptop"><div class="th">${pic}</div><button class="pt" data-a="info" ${at}><span class="kind">${k=='p'?(it.x?'برنامجك':'برنامج'):SN[it.slot]}</span><b>${esc(o.ar||o.en)}</b>${o.ar&&o.en?`<small>${esc(o.en)}</small>`:o.cuisine?`<small>${esc(o.cuisine)}</small>`:''}</button><input class="tm" type="time" aria-label="الوقت" value="${it.t}" ${at}></div>
+ <div class="tagsr">${bkTag(d,k,it)}${c?'<span class="bt b2">غالباً مسكّر هاليوم</span>':''}${k=='r'?`<span class="bt h${o.halal}">${{v:'يقول إنه حلال',s:'بحري وخضار',u:'اسأل عن الحلال',p:'فيه خنزير',c:'حلال موثّق'}[o.halal]}</span>`:''}</div>
+ <div class="acts"><button data-a="pin" ${at} class="${it.pin?'on':''}">${it.pin?'★ مثبّت':'☆ ثبّت'}</button><button data-a="swap" ${at}>بدّل</button>${it.x?'':`<a target="_blank" rel="noopener" href="${maps(k=='r'?o.q:pq(o),ll(o))}">خريطة</a>`}<button data-a="done" ${at}>${it.done?'✓ تم':'تم'}</button><button class="rm" data-a="del" ${at}>امسح</button></div></div>`}
+function emptySlot(d,s){const pl=(S.plan[d]||[]).map(i=>obj('p',i)).find(p=>p&&!p.custom);return `<div class="empty"><button data-a="addk" data-d="${d}" data-k="${s}">+ ${SN[s]}</button>${s=='l'&&pl?`<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${enc('restaurants near '+pq(pl)+', Greece')}">مطاعم قريبة في Google</a>`:''}</div>`}
+function home(){const x=dayOf(D),idx=DAYS.indexOf(x)+1,its=items(D),t=todayStr(),tr=trans(D),left=bookings().filter(b=>!b.ok&&b.b.lv==2).length,hol=HOLIDAYS.find(h=>dlabel(D).startsWith(AR(h[0].split(' ')[0])+' '+h[0].split(' ')[1])),miss=SLOTS.filter(s=>!(S.meals[D]||[]).some(m=>m.slot==s||(s=='c'&&m.slot=='s')));
+ return `<div class="days" id="days">${DAYS.map(y=>`<button data-a="day" data-d="${y.date}" class="${y.date==D?'on':''} ${y.date<t?'past':''}"><span>${y.date==t?'اليوم':dlabel(y.date).split(' · ')[1]}</span><b>${AR(+y.date.slice(8))}</b><span class="dw" data-w="${y.date}"></span></button>`).join('')}</div>
+ <div class="dayt"><div><h1>${dlabel(D)}</h1><div class="mut">اليوم ${AR(idx)} من ${AR(DAYS.length)} · ${AREAS[x.area]}</div></div>${D!=curDay()?'<button class="chip" data-a="today">ارجع لليوم</button>':''}</div>
+ <div id="hw"><div class="wx wload">جاري تحميل الطقس…</div></div>
+ ${left?`<button class="bookbar" data-a="tab" data-v="book"><b>${AR(left)}</b><span>أشياء لازم تحجزها قبل</span><span>شوفها ‹</span></button>`:''}
+ ${hol?`<div class="warn"><b>${AR(hol[0])}</b>: ${esc(hol[1])}</div>`:''}
+ <div class="prow"><h2>برنامج اليوم</h2><button class="chip" data-a="pinall" data-d="${D}">★ ثبّت اليوم كله</button></div>
+ ${tr?`<div class="trans">الانتقال من ${AREAS[tr]} إلى ${AREAS[x.area]} الصبح</div>`:''}
+ ${its.map(i=>itemRow(D,i)).join('')||'<div class="mut pad">ما في برنامج لهاليوم. اضغط «عبّي اليوم».</div>'}
+ ${miss.map(s=>emptySlot(D,s)).join('')}
+ <button class="btn bigb" data-a="addk" data-d="${D}" data-k="p">+ أضف برنامج</button>
+ <div class="row" style="margin-top:10px"><button class="btn ln" data-a="again" data-d="${D}">اقتراح ثاني لليوم</button><button class="btn gd" data-a="fillall">عبّي الجدول كامل</button></div>
+ <div class="mut" style="margin:8px 2px">المثبّت ★ ما يتغيّر أبداً. التعبئة تبدّل بس الاقتراحات اللي ما ثبّتها.</div>`}
+const CLIM={chalkida:[5,17],steni:[0,10],trikala:[0,12],elati:[-3,8],kalambaka:[-1,11],athens:[6,17],arachova:[-3,10],parnassos:[-5,5]};
+function heroWx(o,d,k){const l=LOCS.find(x=>x.k==k),j=o&&o.j,n=j?j.daily.time.indexOf(d):-1;
+ if(n<0){const c=CLIM[k];return `<div class="wx cloud"><div class="wrow">${ico('part',92)}<div class="wt est"><b>من ${R0(c[0])}° إلى ${R0(c[1])}°</b></div></div><div class="wl">${l.ar} · تقدير عام للموسم، مو توقع مؤكد</div></div>`}
+ const y=j.daily,now=d==todayStr(),c=j.current,ty=now?WT(c.weather_code,c.is_day):WT(y.weather_code[n]),H=[];
+ for(let h=0;h<j.hourly.time.length;h++){const q=j.hourly.time[h];if(q.slice(0,10)==d&&(now?q>=c.time.slice(0,13):+q.slice(11,13)>=8))H.push(`<div>${hr(q)}${ico(WT(j.hourly.weather_code[h],+q.slice(11,13)<7||+q.slice(11,13)>=18?0:1),34)}<b>${R0(j.hourly.temperature_2m[h])}°</b></div>`)}
+ const fl=now?c.apparent_temperature:y.apparent_temperature_min[n],rain=y.precipitation_probability_max[n]||0;
+ return `<div class="wx ${ty}"><div class="wrow">${ico(ty,104)}<div class="wt"><b>${R0(now?c.temperature_2m:y.temperature_2m_max[n])}°</b><span>${WN[ty]}</span></div></div>
+ <div class="wl">${l.ar} · ${now?`الحين، تحس فيها ${R0(c.apparent_temperature)}°`:'أعلى درجة'}</div><div class="wm"><span>أعلى <b>${R0(y.temperature_2m_max[n])}°</b></span><span>أقل <b>${R0(y.temperature_2m_min[n])}°</b></span><span>مطر <b>${AR(rain)}٪</b></span>${y.snowfall_sum[n]>0?`<span>ثلج <b>${AR(y.snowfall_sum[n])} سم</b></span>`:''}</div>
+ <div class="hrs">${H.join('')}</div><div class="wup">${o.stale?'بدون إنترنت · ':''}آخر تحديث ${AR(new Date(o.t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}))} · Open-Meteo</div></div>
+ ${rain>=60?'<div class="warn">مطر متوقع. إذا تبي مكان داخلي اضغط «بدّل» على البرنامج، والأماكن الداخلية تطلع أول.</div>':''}<details><summary>شنو نلبس؟</summary>${cloth(fl,y.snowfall_sum[n]>0)}</details>`}
+let RAIN={};
+function paintHome(){const d=D,k=locOf(d),show=o=>{if(tab=='home'&&D==d&&$('#hw'))$('#hw').innerHTML=heroWx(o,d,k)};
+ wx(k).then(show).catch(()=>{if($('#hw')&&D==d)$('#hw').innerHTML='<div class="warn">تعذر جلب الطقس. تأكد من الإنترنت.</div>'});
+ [...new Set(DAYS.map(x=>locOf(x.date)))].forEach(q=>wx(q).then(o=>DAYS.filter(x=>locOf(x.date)==q).forEach(x=>{const i=o.j.daily.time.indexOf(x.date),e=document.querySelector(`[data-w="${x.date}"]`);if(i>=0)RAIN[x.date]=o.j.daily.precipitation_probability_max[i];if(e)e.innerHTML=i<0?'<em>—</em>':ico(WT(o.j.daily.weather_code[i]),30)+`<em>${R0(o.j.daily.temperature_2m_max[i])}°</em>`})).catch(()=>{}));
+ const s=$('#days'),c=s&&s.querySelector('.on');if(c){const a=s.getBoundingClientRect(),b=c.getBoundingClientRect();s.scrollLeft+=b.left+b.width/2-a.left-a.width/2}}
+/* ---------- add / swap sheet ---------- */
+let PK=null;
+function picker(){const{d,k,ref}=PK,wet=(RAIN[d]||0)>=60,L=k=='p'?rankP(d).map(x=>({...x,sc:x.km+(x.used?40:0)+(closed(d,x.p)?200:0)+(wet&&x.p.io=='o'?30:0)+(x.p.hala=='N'?100:0)})).sort((a,b)=>a.sc-b.sc):rankR(d,k).filter(x=>!(S.meals[d]||[]).some(m=>m.id==x.p.id));
+ openSheet(`<div class="row sp"><h3 style="font-size:19px">${ref?'بدّل':'أضف'} · ${dlabel(d)}</h3><button class="x" data-a="close" aria-label="إغلاق">×</button></div>
+ ${ref?'':`<div class="chips">${[['p','برنامج'],['b','ريوق'],['l','غدا'],['c','قهوة وحلا'],['d','عشا']].map(([v,l])=>`<button class="chip ${k==v?'on':''}" data-a="pk" data-v="${v}">${l}</button>`).join('')}</div>`}
+ ${k=='p'?'<div class="own"><input id="own" maxlength="60" placeholder="اكتب برنامج من عندك"><button class="btn" data-a="own">أضف</button></div>':''}
+ ${L.map(x=>{const p=x.p,b=k=='p'?bk(d,'p',{id:p.id}):{lv:0};return `<button class="opt" data-a="choose" data-id="${p.id}"><b>${esc(p.ar||p.en)}</b><small>${p.ar?esc(p.en):esc(p.cuisine)}</small><span>${x.km<5?'<i>قريب</i>':''}${k=='p'&&p.io!='o'?'<i>داخلي</i>':''}${x.used?'<i>في يوم ثاني</i>':''}${k=='p'&&closed(d,p)?'<i class="bad">غالباً مسكّر</i>':''}${p.hala=='N'?'<i class="bad">مو لهالة</i>':p.hala=='E'?'<i>ممتاز لهالة</i>':''}${b.lv==2?'<i class="bad">يحتاج حجز</i>':''}${k!='p'?`<i class="${p.halal=='p'?'bad':''}">${HALALTXT[p.halal]}</i>`:''}</span></button>`}).join('')}
+ ${ref?`<h3 style="margin-top:14px">أو انقله ليوم ثاني</h3><div class="chips">${DAYS.filter(x=>x.date!=d).map(x=>`<button class="chip" data-a="mv" data-d="${x.date}">${dlabel(x.date).split(' · ')[0]}</button>`).join('')}</div>`:''}`)}
+function place(d,k,it){const a=k=='r'?'meals':'plan',r=PK&&PK.ref;(S[a][d]=S[a][d]||[]);if(r){const o=S[a][d][r.i];it.t=o.t;if(o.slot)it.slot=o.slot;S[a][d][r.i]=it}else S[a][d].push(it);if(S.no&&S.no[d])S.no[d]=S.no[d].filter(i=>i!=it.id);save()}
 function places(){const L=P.filter(p=>(F.area=='all'||p.area==F.area)&&F.tags.every(t=>p.tags.includes(t)));
  return chips([['all','الكل'],...Object.entries(AREAS)],v=>F.area==v,'farea')+chips(Object.entries(TAGS),v=>F.tags.includes(v),'ftag')+`<div class="mut" style="margin-bottom:8px">${AR(L.length)} مكان من ${AR(P.length)}</div>`+L.map(placeCard).join('')}
 const MT=[['b','ريوق'],['l','غدا'],['d','عشا'],['cs','قهوة وحلا']];
@@ -169,9 +296,9 @@ function food(){const hf=h=>!F.halal||(F.halal=='np'?h!='p':F.halal.includes(h))
 const back='<button class="btn sm ln" style="margin-bottom:8px" data-a="tab" data-v="more">‹ المزيد</button>';
 function hala(){return back+`<div class="warn">هالة (٦ سنوات): لبس ثلج كامل، قفازات وجوارب احتياط، وإشراف دائم قرب الماء والجبل.</div>`+[...KIDS_IDS.map(i=>find('p',i)),...KIDS_EXTRA].map(placeCard).join('')+'<div class="mut">Jumbo وMoustakas Toys: ما تأكدنا من فروع محددة، فما أضفناها.</div>'}
 function wxView(){wxSel=wxSel||locOf(curDay());return back+chips(LOCS.map(l=>[l.k,l.ar]),v=>wxSel==v,'wloc')+'<div id="wbox" class="mut">جاري التحميل…</div>'}
-function plan(){return DAYS.map(x=>`<div class="card"><div class="pad"><div class="row sp"><h3>${dlabel(x.date)}</h3><span class="tag n">${AREAS[x.area]}</span></div>${planBlock(x.date)}<button class="btn sm ln" data-a="addday" data-d="${x.date}">+ إضافة</button></div></div>`).join('')+`<div class="row"><button class="btn gd" data-a="export">تصدير نسخة JSON</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label><button class="btn ln" data-a="reset">إرجاع الاقتراحات</button></div>`}
+function plan(){return back+DAYS.map(x=>`<button class="card pad opt" data-a="day" data-d="${x.date}"><div class="row sp"><b>${dlabel(x.date)}</b><span class="tag n">${AREAS[x.area]}</span></div>${items(x.date).map(i=>`<div style="font-size:15px;margin-top:4px"><span class="mut" style="font-size:14px">${AR(i.it.t)}</span> ${i.it.pin?'★ ':''}${esc(i.o.ar||i.o.en)}</div>`).join('')||'<div class="mut">فاضي</div>'}</button>`).join('')+`<div class="row"><button class="btn gd" data-a="export">نسخة احتياطية</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label><button class="btn ln" data-a="reset">ابدأ الجدول من جديد</button></div>`}
 function more(){const pk=Object.entries(PACK).map(([w,l])=>`<details><summary>${w=='common'?'أغراض عامة':'شنطة '+w}</summary>${l.map(it=>`<label class="it"><input type="checkbox" data-a="pack" data-k="${esc(w+'|'+it)}" ${S.pack[w+'|'+it]?'checked':''}><span class="t">${esc(it)}</span></label>`).join('')}</details>`).join('');
- return `<div class="row" style="margin-bottom:10px"><button class="btn b2" data-a="tab" data-v="shop">التسوق والآوتلت</button><button class="btn" data-a="tab" data-v="hala">عالم هالة</button><button class="btn tq" data-a="tab" data-v="wx">الطقس</button></div><details open><summary>محوّل اليورو ⇄ الدينار البحريني</summary><div class="pad">${fxLine()}<div style="margin:10px 0 4px">EUR</div><input type="number" inputmode="decimal" id="eur" value="100"><div style="margin:10px 0 4px">BHD</div><input type="number" inputmode="decimal" id="bhd" value="${FX?bhd(100):''}"></div></details>
+ return `<div class="row" style="margin-bottom:10px"><button class="btn b2" data-a="tab" data-v="shop">التسوق والآوتلت</button><button class="btn" data-a="tab" data-v="hala">عالم هالة</button><button class="btn tq" data-a="tab" data-v="wx">الطقس</button><button class="btn gd" data-a="tab" data-v="plan">كل الأيام مرة وحدة</button></div><details open><summary>محوّل اليورو ⇄ الدينار البحريني</summary><div class="pad">${fxLine()}<div style="margin:10px 0 4px">EUR</div><input type="number" inputmode="decimal" id="eur" value="100"><div style="margin:10px 0 4px">BHD</div><input type="number" inputmode="decimal" id="bhd" value="${FX?bhd(100):''}"></div></details>
  <h2>قائمة التجهيز</h2>${pk}
  <details><summary>تنبيهات الأعياد (تحقق قبل الروحة)</summary>${HOLIDAYS.map(h=>`<div class="warn"><b>${h[0]}</b>: ${h[1]}</div>`).join('')}<div class="mut" style="padding-bottom:8px">هذي ملاحظات عامة مو جدول رسمي. تأكد من ساعات كل موقع.</div></details>
  <details><summary>بطاقة الأكل الحلال (عربي / يوناني)</summary>${GREEK.map(g=>`<div>${g[0]}</div><div class="gr">${g[1]}</div>`).join('')}<div class="warn">الجيروس السياحي أحياناً يخلط خنزير ودجاج على نفس السيخ. الأسماك والخضار أأمن، واسأل دائماً عن اللحم الحلال.</div></details>
@@ -214,22 +341,20 @@ async function initMap(){const slot=$('#mapslot');if(!slot)return;
  MAP.invalidateSize();drawMap()}
 function locate(){if(!navigator.geolocation||!MAP){toast('الموقع غير متاح');return}
  navigator.geolocation.getCurrentPosition(p=>{const L=window.L;if(MLAY.me)MAP.removeLayer(MLAY.me);MLAY.me=L.circleMarker([p.coords.latitude,p.coords.longitude],{radius:9,color:'#fff',weight:2,fillColor:'#2196f3',fillOpacity:1}).addTo(MAP);MAP.setView([p.coords.latitude,p.coords.longitude],14)},()=>toast('ما قدرنا نحدد موقعك'),{timeout:10000})}
-const VIEWS={home,places,food,hala,wx:wxView,plan,more,map:mapView,shop};
+const VIEWS={home,book,places,food,hala,wx:wxView,plan,more,map:mapView,shop};
 function render(keep){const y=scrollY;$('#view').innerHTML=VIEWS[tab]();if(tab=='map')initMap();document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v==tab||(b.dataset.v=='more'&&SUBTABS.includes(tab))));
  document.querySelectorAll('.ph[data-wiki]').forEach(e=>iob.observe(e));if(keep)scrollTo(0,y);
- if(tab=='home'){const k=locOf(curDay()),cd=curDay();wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),d=o.j.daily,i=d.time.indexOf(cd),h=$('#hw');if(h)h.innerHTML=i>=0?`<b>${l.ar}</b>: ${esc(WC(d.weather_code[i]))} · الآن ${AR(Math.round(o.j.current.temperature_2m))}° (إحساس ${AR(Math.round(o.j.current.apparent_temperature))}°) · عظمى ${AR(Math.round(d.temperature_2m_max[i]))}° / صغرى ${AR(Math.round(d.temperature_2m_min[i]))}° · مطر ${AR(d.precipitation_probability_max[i])}٪`+cloth(o.j.current.apparent_temperature,d.snowfall_sum[i]>0):`<span class="tag g">تقدير مناخي — مو توقع مؤكد</span><br>الآن بـ${l.ar}: ${AR(Math.round(o.j.current.temperature_2m))}°`}).catch(()=>{$('#hw')&&($('#hw').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}
- if(tab=='wx'){const k=wxSel;wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),b=$('#wbox');if(b&&k==wxSel)b.innerHTML=curCard(o,l)+'<h2>الساعات القادمة</h2>'+hourly(o)+'<h2>أيام الرحلة (١٩ يوم)</h2>'+tripStrip(o)+'<div class="src">توقعات Open-Meteo تغطي ١٦ يوم فقط. بعدها تقدير مناخي بدون أرقام.</div>'}).catch(()=>{$('#wbox')&&($('#wbox').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}}
+ if(tab=='home')paintHome();
+ if(tab=='wx'){const k=wxSel;wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),b=$('#wbox');if(b&&k==wxSel)b.innerHTML=curCard(o,l)+'<h2>الأيام الجاية</h2>'+tripStrip(o)+'<div class="src">توقعات Open-Meteo تغطي ١٦ يوم فقط.</div>'}).catch(()=>{$('#wbox')&&($('#wbox').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}}
 /* ---------- sheet ---------- */
-function openSheet(h){$('#sheetc').innerHTML=h;$('#sheet').classList.add('on')}
+function openSheet(h){$('#toast').style.display='none';$('#sheetc').innerHTML=h;$('#sheet').classList.add('on')}
 const closeSheet=()=>$('#sheet').classList.remove('on');
-function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',1800)}
+function toast(m){const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(undoToast.h);undoToast.h=setTimeout(()=>t.style.display='none',1800)}
 let pend=null;
 function pickDay(){const p=find(pend.k,pend.id);openSheet(`<h3>${esc(p.ar||p.en)}</h3>${pend.k=='r'?`<div class="chips">${Object.entries(MEALS).map(([m,l])=>`<button class="chip ${pend.slot==m?'on':''}" data-a="slot" data-v="${m}">${l}</button>`).join('')}</div>`:''}<div class="mut">اختر اليوم</div>`+DAYS.map(x=>`<button class="btn ${x.area==p.area?'':'ln'}" style="width:100%;margin:4px 0;justify-content:space-between" data-a="pick" data-d="${x.date}"><span>${dlabel(x.date)}</span><span>${AREAS[x.area]}</span></button>`).join('')+'<button class="btn ln" style="width:100%;margin-top:8px" data-a="close">إغلاق</button>')}
-function addDayPicker(d){const B=(a,id,t)=>`<button class="btn ln" style="width:100%;margin:3px 0;justify-content:flex-start" data-a="${a}" data-d="${d}" data-id="${id}">${esc(t)}</button>`;
- openSheet(`<h3>${dlabel(d)}</h3><div class="mut">أضف مكان:</div>`+[...P,...KIDS_EXTRA,...OUTX].map(p=>B('pickp',p.id,p.ar)).join('')+`<div class="mut" style="margin-top:8px">أو مطعم:</div>`+R.map(r=>B('pickr',r.id,r.en)).join('')+'<button class="btn" style="width:100%;margin-top:8px" data-a="close">إغلاق</button>')}
 /* ---------- events ---------- */
-function addTo(k,id,d,slot){if(k=='p')(S.plan[d]=S.plan[d]||[]).push({id,done:0});else(S.meals[d]=S.meals[d]||[]).push({id,slot,done:0});save();toast('تمت الإضافة')}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v,d=b.dataset.d,i=+b.dataset.i,id=b.dataset.id;
+function addTo(k,id,d,slot){PK=null;const L=S.plan[d]||[];place(d,k,k=='p'?{id,done:0,pin:1,t:times(d).find(t=>!L.some(i=>i.t==t))||'20:45'}:{id,slot,done:0,pin:1,t:TM[slot]});toast('تمت الإضافة وثبّتناه')}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,v=b.dataset.v,d=b.dataset.d,i=+b.dataset.i,id=b.dataset.id,k=b.dataset.k;
  if(a=='close'){closeSheet();return}
  if(a=='tab'){tab=v;render();scrollTo(0,0);return}
  if(a=='farea')F.area=v;else if(a=='ftag')F.tags=F.tags.includes(v)?F.tags.filter(t=>t!=v):[...F.tags,v];
@@ -238,22 +363,34 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a=='add'){pend={k:b.dataset.k,id:isNaN(id)?id:+id,slot:b.dataset.slot||'l'};pickDay();return}
  else if(a=='slot'){pend.slot=v;pickDay();return}
  else if(a=='pick'){addTo(pend.k,pend.id,d,pend.slot);closeSheet();return}
- else if(a=='addday'){addDayPicker(d);return}
- else if(a=='pickp'){addTo('p',isNaN(id)?id:+id,d);closeSheet();if(tab=='plan'||tab=='home')render(1);return}
- else if(a=='pickr'){openSheet(`<h3>الوجبة</h3><div class="row">${Object.entries(MEALS).map(([m,l])=>`<button class="btn" data-a="mealgo" data-v="${m}" data-d="${d}" data-id="${id}">${l}</button>`).join('')}</div>`);return}
- else if(a=='mealgo'){addTo('r',id,d,v);closeSheet();if(tab=='plan'||tab=='home')render(1);return}
- else if(a=='done'){S.plan[d][i].done^=1;save()}
- else if(a=='del'){S.plan[d].splice(i,1);save()}
- else if(a=='mdone'){S.meals[d][i].done^=1;save()}
- else if(a=='mdel'){S.meals[d].splice(i,1);save()}
+ else if(a=='day'||a=='today'){D=d||curDay();tab='home';render();scrollTo(0,0);return}
+ else if(a=='info'){const x=S[k=='r'?'meals':'plan'][d][i];if(!x.x)openSheet((k=='r'?restCard:placeCard)(find(k,x.id))+'<button class="btn ln" style="width:100%" data-a="close">إغلاق</button>'),document.querySelectorAll('#sheet .ph[data-wiki]').forEach(e=>iob.observe(e));return}
+ else if(a=='pin'){const x=S[k=='r'?'meals':'plan'][d][i];x.pin=x.pin?0:1;save();toast(x.pin?'ثبّتناه، ما راح يتغيّر':'شلنا التثبيت')}
+ else if(a=='pinall'){snap();[...(S.plan[d]||[]),...(S.meals[d]||[])].forEach(x=>x.pin=1);save();undoToast('ثبّتنا اليوم كله')}
+ else if(a=='done'){const x=S[k=='r'?'meals':'plan'][d][i];x.done=x.done?0:1;save()}
+ else if(a=='del'){snap();const x=S[k=='r'?'meals':'plan'][d].splice(i,1)[0];if(!x.x)((S.no=S.no||{})[d]=S.no[d]||[]).push(x.id);save();undoToast('مسحناه')}
+ else if(a=='undo'){if(SNAP){S=JSON.parse(SNAP);SNAP=null;save()}$('#toast').style.display='none'}
+ else if(a=='again'){snap();const c=[...(S.plan[d]||[]),...(S.meals[d]||[])].filter(x=>!keepIt(x));if(!c.length){toast('كل شي مثبّت. شيل تثبيت شي عشان نبدّله');return}
+  AV[d]=[...(AV[d]||[]),...c.map(x=>x.id)];autofill(d,AV[d]);const n=[...S.plan[d],...S.meals[d]].filter(x=>!keepIt(x)).length;if(n<c.length){AV[d]=c.map(x=>x.id);S=JSON.parse(SNAP);autofill(d,AV[d])}save();undoToast('هذا اقتراح ثاني')}
+ else if(a=='fillall'){snap();const f=startDay();let n=0;DAYS.forEach(x=>{if(x.date>=f){S.plan[x.date]=(S.plan[x.date]||[]).filter(keepIt);S.meals[x.date]=(S.meals[x.date]||[]).filter(keepIt)}});DAYS.forEach(x=>{if(x.date>=f){autofill(x.date);n++}});save();undoToast('تعبّى الجدول: '+AR(n)+' يوم')}
+ else if(a=='addk'){PK={d,k};picker();return}
+ else if(a=='swap'){const x=S[k=='r'?'meals':'plan'][d][i];PK={d,k:k=='r'?(x.slot=='s'?'c':x.slot):'p',ref:{k,i}};picker();return}
+ else if(a=='pk'){PK.k=v;picker();return}
+ else if(a=='own'||a=='choose'){const o=a=='own',tx=o&&$('#own').value.trim();if(o&&!tx){toast('اكتب اسم البرنامج');return}snap();const z=PK.d,m=PK.k!='p',L=S.plan[z]||[];
+  place(z,m?'r':'p',m?{id,slot:PK.k,done:0,pin:1,t:TM[PK.k]}:{id:o?'x'+Date.now():isNaN(id)?id:+id,...(o?{x:tx}:{}),done:0,pin:1,t:times(z).find(t=>!L.some(i=>i.t==t))||'20:45'});closeSheet();undoToast(PK.ref?'بدّلناه وثبّتناه':'ضفناه وثبّتناه')}
+ else if(a=='mv'){snap();const q=PK.ref,n=q.k=='r'?'meals':'plan',x=S[n][PK.d].splice(q.i,1)[0];x.pin=1;(S[n][d]=S[n][d]||[]).push(x);save();closeSheet();undoToast('نقلناه إلى '+dlabel(d).split(' · ')[0])}
+ else if(a=='booked'){S.bk=S.bk||{};S.bk[k]=S.bk[k]?0:1;save()}
  else if(a=='pack'){S.pack[b.dataset.k]=b.checked?1:0;save();return}
  else if(a=='export'){const u=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='escape-greece-2026-backup.json';l.click();return}
- else if(a=='reset'){if(confirm('إرجاع الخطة للاقتراحات؟ ستُحذف تعديلاتك على الأماكن والوجبات.')){S.plan=fresh().plan;S.meals={};save()}}
+ else if(a=='reset'){if(confirm('نبدأ الجدول من جديد؟ بينمسح كل اللي ثبّته وضفته.')){snap();S.plan={};S.meals={};S.no={};DAYS.forEach(x=>autofill(x.date));save();undoToast('رجع الجدول من البداية')}}
  render(1)});
-document.addEventListener('change',e=>{if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{}};save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
+document.addEventListener('change',e=>{if(e.target.classList.contains('tm')){const q=e.target.dataset,x=S[q.k=='r'?'meals':'plan'][q.d][+q.i];if(e.target.value){x.t=e.target.value;x.pin=1;save();toast('غيّرنا الوقت وثبّتناه')}render(1);return}if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{},no:j.no||{},bk:j.bk||{},af:j.af};upgrade(0);save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
 document.addEventListener('input',e=>{if(e.target.id=='eur'&&FX)$('#bhd').value=bhd(+e.target.value||0);if(e.target.id=='bhd'&&FX)$('#eur').value=((+e.target.value||0)/FX.rate).toFixed(2)});
 $('#sheet').addEventListener('click',e=>{if(e.target.id=='sheet')closeSheet()});
-render();loadFX();
+/* fresh temperature every time the page is looked at again */
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;let old=0;const was=VD;VD=curDay();if(was!=VD&&D==was)D=VD;if(Date.now()-WXT>6e5){Object.keys(WX).forEach(k=>delete WX[k]);WXALL=null;WXT=Date.now();old=1}if((old||was!=VD)&&(tab=='home'||tab=='wx')&&!$('#sheet').classList.contains('on'))render(1)});
+let WXT=Date.now(),VD=curDay();
+upgrade(NEW);render();loadFX();
 </script>
 </body>
 </html>

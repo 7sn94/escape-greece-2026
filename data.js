@@ -6,13 +6,15 @@ const TAGS={x:'كريسماس',k:'أطفال',i:'داخلي',s:'ثلج',h:'تس�
 const LEGS=[['2026-12-15','2026-12-21','ch'],['2026-12-22','2026-12-24','tr'],['2026-12-25','2026-12-29','at'],['2026-12-30','2027-01-02','ar']];
 const LOCS=[
  {k:'chalkida',ar:'خلكيدا',lat:38.4636,lon:23.5970},
+ {k:'steni',ar:'ستيني (الجبل)',lat:38.5833,lon:23.8167},
+ {k:'elati',ar:'إيلاتي (الجبل)',lat:39.5022,lon:21.5383},
  {k:'trikala',ar:'تريكالا',lat:39.5555,lon:21.7684},
  {k:'kalambaka',ar:'كالامباكا / ميتيورا',lat:39.7054,lon:21.6307},
  {k:'athens',ar:'أثينا',lat:37.9838,lon:23.7275},
  {k:'arachova',ar:'أراخوفا',lat:38.4798,lon:22.5864},
  {k:'parnassos',ar:'بارناسوس (كيلاريا)',lat:38.5547,lon:22.6100}]; // ponytail: parnassos elevation left to Open-Meteo DEM
 const AREALOC={ch:'chalkida',tr:'trikala',at:'athens',ar:'arachova'};
-const DAYLOC={'2026-12-23':'kalambaka','2027-01-01':'parnassos','2026-12-31':'arachova'};
+const DAYLOC={'2026-12-18':'steni','2026-12-24':'elati','2026-12-23':'kalambaka','2027-01-01':'parnassos','2026-12-31':'arachova'};
 // places: id,en,ar,area,town,desc,tags(x k i s h f ; indoor via io),io(i/o/b),hala,wiki
 const P=[
 [1,'Chalkida Waterfront','واجهة خلكيدا البحرية','ch','Chalkida','ممشى على البحر مع مقاهي ومطاعم أسماك، حلو للمشي مساءً.','f','o','A','Chalcis'],
@@ -45,7 +47,7 @@ const P=[
 [28,'Piraeus Mikrolimano','ميكروليمانو','at','Piraeus, Athens','مرسى صغير بمطاعم أسماك على البحر.','','o','A',null],
 [29,'Glyfada','غليفادا','at','Glyfada, Athens','منطقة ساحلية فيها محلات ومقاهي.','h','o','A','Glyfada'],
 [30,'Little Kook','ليتل كوك','at','Psyrri, Athens','كافيه خيالي بديكور كريسماس، حلويات وكيك.','x k','i','E',null],
-[31,'The Christmas Factory (Technopolis)','مصنع الكريسماس (تكنوبوليس)','at','Technopolis, Gazi, Athens','فعالية كريسماس كبيرة. مواعيد وأسعار 2026 غير مؤكدة، تحقق قبل.','x k','b','E',null],
+[31,'The Christmas Factory (Technopolis)','مصنع الكريسماس (تكنوبوليس)','at','Technopolis, Gazi, Athens','فعالية كريسماس كبيرة للأطفال، من ٢١ نوفمبر ٢٠٢٦ إلى ٦ يناير ٢٠٢٧.','x k','b','E',null],
 [32,'XPLORE Entertainment Center (Golden Hall)','إكسبلور (غولدن هول)','at','Golden Hall, Maroussi, Athens','مركز ترفيه عائلي داخل المول.','k','i','E',null],
 [33,'Museum of Illusions Athens','متحف الأوهام أثينا','at','Athens','متحف داخلي تفاعلي وتصوير ممتع.','k','i','A',null],
 [34,'Attica Zoological Park','حديقة حيوان أتيكا','at','Spata, Athens','حديقة حيوان كبيرة، يحتاج وقت ومشي.','k','o','W','Attica_Zoological_Park'],
@@ -71,6 +73,7 @@ const COORDS={1:[38.4625,23.595],2:[38.46278,23.58944],3:[38.46517,23.58437],4:[
 // COORDS-END
 // verified prices only (EUR)
 const PRICE={
+ 31:{eur:10,note:'دخول عام للشخص من ٢٣ ديسمبر إلى ٦ يناير. مجاني لين ٣ سنوات',src:'https://www.discovergreece.com/event/christmas-factory-2026'},
  26:{eur:30,note:'تذكرة كاملة (مخفّضة €15). مصادر متضاربة، تأكد من الموقع الرسمي',src:'https://www.athenstourism.org/acropolis-tickets/'},
  14:{eur:5,note:'لكل دير، كاش، الأطفال تحت ١٢ غالباً مجاناً',src:'https://visitmeteora.travel/faq/what-is-the-entrance-fee-for-the-monasteries-2/'}};
 // extra kids pick (not counted in the 50)
@@ -181,7 +184,7 @@ const R=[
 ["r93","Granello","at","Perikleous 18, Athens center","l d","إيطالي / بيتزا",'',"u",0,"https://www.openstreetmap.org/node/9668183275","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://granellopizza.gr",[37.97668, 23.73177]],
 ["r94","Gyristroula","at","Plateia Agion Asomaton 9, Athens center","l d","سوفلاكي",'',"p",0,"https://www.openstreetmap.org/node/3463573908","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://gyristroula.gr/",[37.97707, 23.72128]],
 ["r95","Happy Blender","at","Ifaistoy 39, Athens center","b c s","فطور / قهوة",'',"u",0,"https://www.openstreetmap.org/node/5338960422","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://happyblender.gr/",[37.97634, 23.72333]],
-["r96","Hard Rock Cafe","at","Adrianoy 52, Athens center","b l d","أمريكي",'',"u",0,"https://www.openstreetmap.org/way/223578260","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://www.hardrockcafe.com/location/athens/",[37.97563, 23.72528]],
+["r96","Hard Rock Cafe","at","Adrianoy 52, Athens center","b l d","أمريكي",'',"p",0,"https://www.openstreetmap.org/way/223578260","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://www.hardrockcafe.com/location/athens/",[37.97563, 23.72528]],
 ["r97","Pame Plateia","at","Vasileos Payloy 104, Spata","l d","سوفلاكي",'',"p",0,"https://www.openstreetmap.org/way/1172230165","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://pameplateiaspata.gr/",[37.96205, 23.91415]],
 ["r98","Spitiko Apla","at","Lazaraki 15, Glyfada","l d","يوناني",'',"u",0,"https://www.openstreetmap.org/way/170250579","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://spitikoapla.gr/",[37.86402, 23.74782]],
 ["r99","Yi (Gi)","at","Grigorioy Labraki 69, Glyfada","b l d","بيتزا / برغر",'',"u",0,"https://www.openstreetmap.org/node/3659686317","مصدر OpenStreetMap — تأكد من المواعيد · الموقع: https://yiathens.gr/",[37.86775, 23.75708]],
@@ -207,8 +210,7 @@ R.forEach(r=>{r.q=r.en+', '+r.town});
 const HALALTXT={c:'شهادة حلال موثقة',v:'حلال حسب إفادة المطعم/الموقع',s:'بحري وخضار (بدون ضمان حلال)',u:'غير مؤكد',p:'يقدّم خنزير/كحول'};
 const MEALS={b:'فطور',l:'غداء',d:'عشاء',c:'قهوة',s:'حلى'};
 // seed suggestion per day (place ids)
-const SEED={'2026-12-15':[1,2],'2026-12-16':[3,6],'2026-12-17':[5,12],'2026-12-18':[4],'2026-12-19':[7,8],'2026-12-20':[10,9],'2026-12-21':[],'2026-12-22':[13],'2026-12-23':[14,15],'2026-12-24':[17,18],'2026-12-25':[23,25],'2026-12-26':[24,30],'2026-12-27':[38,32],'2026-12-28':[34,36],'2026-12-29':[26,27,31],'2026-12-30':[42,49],'2026-12-31':[45],'2027-01-01':[44],'2027-01-02':[47]};
-const SEEDNOTE={'2026-12-20':'اقتراح: دريمونا أو إديبسو أو يوم راحة (اختر واحد)','2026-12-21':'اقتراح: تسوق أطفال في خلكيدا','2026-12-22':'اقتراح: الانتقال لتريكالا','2026-12-25':'اقتراح: الانتقال لأثينا','2026-12-29':'بدائل: أكروبوليس أو ليكابيتوس أو مصنع الكريسماس (اختر واحد)','2026-12-30':'اقتراح: الانتقال لأراخوفا (كريا اختياري)'};
+const SEED={'2026-12-15':[1,2],'2026-12-16':[3,6],'2026-12-17':[5,12],'2026-12-18':[4],'2026-12-19':[7,8],'2026-12-20':[10],'2026-12-21':[6],'2026-12-22':[13],'2026-12-23':[14,15],'2026-12-24':[17,18],'2026-12-25':[23,25],'2026-12-26':[24,30],'2026-12-27':[38,32],'2026-12-28':[34,36],'2026-12-29':[26,31],'2026-12-30':[49,42],'2026-12-31':[45],'2027-01-01':[44],'2027-01-02':[47,48]};
 const HOLIDAYS=[
 ['24 ديسمبر','محلات ومواقع كثيرة تسكّر بدري. تحقق من ساعات العمل.'],
 ['25 ديسمبر','عيد الميلاد: أغلب المحلات والمتاحف والمواقع الأثرية مسكّرة. الأكروبوليس مسكّر. المطاعم قليلة ومحجوزة، احجز بدري.'],
@@ -226,3 +228,18 @@ const GREEK=[
 ['هل اللحم حلال؟','Το κρέας είναι χαλάλ;'],
 ['ما نأكل خنزير لأسباب دينية.','Δεν τρώμε χοιρινό για θρησκευτικούς λόγους.'],
 ['عندكم سمك أو خضار؟','Έχετε ψάρι ή λαχανικά;']];
+
+// booking need per place: lv 2 = must book ahead, 1 = better online / confirm first. No entry = no booking. Checked 2026-12-16.
+const BOOK={
+ 26:{lv:2,t:'الدخول بوقت محدد، لازم تشتري التذكرة أونلاين قبل. احجز قبلها بكم يوم.',u:'https://hhticket.gr/',ul:'التذاكر'},
+ 46:{lv:2,t:'لازم حجز مع الشركة. اسأل عن التأمين وأقل عمر.'},
+ 44:{lv:2,t:'احجز مدرسة التزلج لهالة والمعدات قبل، وتأكد إن المركز فاتح (يعتمد على الثلج).',u:'https://www.parnassos-ski.gr/',ul:'موقع المركز'},
+ 9:{lv:1,t:'إذا تبون السبا، اتصل واحجز واسأل عن عمر الأطفال.'},
+ 13:{lv:1,t:'الدخول كان مجاني السنة اللي فاتت. تأكد من مواعيد هالسنة قبل لا تروح.'},
+ 30:{lv:1,t:'زحمة وايد في الكريسماس. اسأل عن الحجز أو روح بدري.'},
+ 31:{lv:1,t:'التذكرة ١٠ يورو في هالفترة. تأكد من ساعات اليوم قبل لا تروح.',u:'https://www.thisisathens.org/events/dei-christmas-factory-2026-christmas-without-borders',ul:'تفاصيل'},
+ 32:{lv:1,t:'التذاكر أونلاين أو من المكان. الأحد يفتح ١١ لين ٧ (الألعاب Adventure مواعيدها غير).',u:'https://www.x-plore.gr/faq.asp?lang=en',ul:'الموقع الرسمي'},
+ 34:{lv:1,t:'التذكرة أونلاين تخليك تتخطى الطابور. يفتح من ٩ الصبح لين الغروب.',u:'https://www.atticapark.com/',ul:'الموقع الرسمي'},
+ 33:{lv:1,t:'ما تأكدنا من نظام التذاكر. شوف موقعهم قبل.'},
+ 22:{lv:1,t:'ما تأكدنا من مواعيد الأعياد. اتصل قبل.'},
+ k1:{lv:1,t:'ما تأكدنا إنه فاتح هالفترة. اتصل قبل لا تروح.'}};
