@@ -103,7 +103,7 @@ h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
 <div id="sheet"><div id="sheetc"></div></div>
 <div id="lb"></div>
 <div id="toast"></div>
-<script src="data.js?v=20261220z"></script>
+<script src="data.js?v=20261224a"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -209,7 +209,7 @@ const R0=n=>{const v=Math.round(n)||0;return v<0?'\u2066−'+AR(-v)+'\u2069':AR(
 /* ---------- schedule engine ---------- */
 const TP=['10:00','14:30','17:30','20:45'],TM={b:'08:30',l:'13:00',c:'16:30',s:'16:30',d:'19:30'},SLOTS=['b','l','c','d'],SN={b:'ريوق',l:'غدا',c:'قهوة وحلا',s:'قهوة وحلا',d:'عشا'};
 const trans=d=>{const i=DAYS.findIndex(x=>x.date==d);return i>0&&DAYS[i-1].area!=DAYS[i].area?DAYS[i-1].area:null};
-const times=d=>d=='2026-12-27'?['11:00','15:00','17:30','20:45']:d=='2026-12-30'?['11:30','15:00','17:30','20:45']:trans(d)?['15:00','17:30','20:45']:TP;
+const times=d=>d=='2026-12-24'?['10:00','14:30']:d=='2026-12-27'?['11:00','15:00','17:30','20:45']:d=='2026-12-30'?['11:30','15:00','17:30','20:45']:trans(d)?['15:00','17:30','20:45']:TP;
 const ctr=a=>{const l=LOCS.find(x=>x.k==AREALOC[a]);return[l.lat,l.lon]};
 const GEOFB=[[/Eretria/,COORDS[5]],[/Steni/,COORDS[4]],[/Elati/,COORDS[18]],[/Kastraki/,COORDS[15]],[/Kalambaka/,[39.7054,21.6307]],[/Livadeia/,[38.436,22.875]],[/Livadi/,COORDS[45]],[/Kifisia/,[38.074,23.811]]];
 const geo=o=>ll(o)||(GEOFB.find(g=>g[0].test(o.town||''))||[])[1]||ctr(o.area);
@@ -226,17 +226,17 @@ function rankP(d,skip){const a=dayOf(d).area,keep=(S.plan[d]||[]).map(i=>obj('p'
  return allP().filter(p=>p.area==a&&!(skip||[]).includes(p.id)&&!keep.includes(p)).map(p=>({p,km:km(an,geo(p)),used:else_.has(p.id)})).sort((x,y)=>x.km-y.km)}
 function fillPlaces(d,avoid){if(ATHM_D(d))return;const L=S.plan[d]=S.plan[d]||[],T=times(d),bad=p=>p.hala=='N'||closed(d,p)||nos(d).includes(p.id)||avoid.includes(p.id);
  const put=p=>{const t=T.find(t=>!L.some(i=>i.t==t))||'20:45';L.push({id:p.id,done:0,s:1,t})};
- for(const id of SEED[d]||[]){const p=find('p',id);if(L.length<2&&p&&!bad(p)&&!L.some(i=>i.id==id))put(p)}
+ for(const id of SEED[d]||[]){const p=find('p',id);if(L.filter(i=>!i.a).length<2&&p&&!bad(p)&&!L.some(i=>i.id==id))put(p)}
  const near=()=>rankP(d).filter(x=>!bad(x.p)&&x.km<=15);
- while(L.length<2){const c=near().find(x=>!x.used);if(!c)break;put(c.p)}
- if(!L.length){const c=near()[0];if(c)put(c.p)}}
-function rankR(d,slot){const tr=slot=='b'&&trans(d),a=tr||dayOf(d).area,pl=(S.plan[d]||[]).slice().sort((x,y)=>(x.t||'')<(y.t||'')?-1:1).map(i=>obj('p',i)).filter(p=>p&&!p.custom),
+ while(L.filter(i=>!i.a).length<2){const c=near().find(x=>!x.used);if(!c)break;put(c.p)}
+ if(!L.filter(i=>!i.a).length){const c=near()[0];if(c)put(c.p)}}
+function rankR(d,slot){const tr=slot=='b'&&trans(d),a=d==D24&&slot=='d'?'ch':tr||dayOf(d).area,pl=(S.plan[d]||[]).slice().sort((x,y)=>(x.t||'')<(y.t||'')?-1:1).map(i=>obj('p',i)).filter(p=>p&&!p.custom),
  an=slot=='b'||slot=='d'||!pl.length?ctr(a):geo(slot=='l'?pl[0]:pl[pl.length-1]);
  return R.filter(r=>r.area==a&&(slot=='c'||slot=='s'?r.meals.includes('c')||r.meals.includes('s'):r.meals.includes(slot))).map(r=>{const k=km(an,geo(r));return{p:r,km:k,sc:k+({v:-4,s:-2,p:60}[r.halal]||0)+usage(r.id,d)*8}}).sort((x,y)=>x.sc-y.sc)}
-function fillMeals(d,avoid){if(ATHM_D(d))return;const L=S.meals[d]=S.meals[d]||[],kook=(S.plan[d]||[]).some(i=>i.id==30);
- SLOTS.forEach(s=>{if(L.some(m=>m.slot==s||(s=='c'&&m.slot=='s'))||(s=='c'&&kook))return;
+function fillMeals(d,avoid,only){if(ATHM_D(d))return;const L=S.meals[d]=S.meals[d]||[],kook=(S.plan[d]||[]).some(i=>i.id==30);
+ SLOTS.forEach(s=>{if(only&&s!=only||s=='c'&&d==D24)return;if(L.some(m=>m.slot==s||(s=='c'&&m.slot=='s'))||(s=='c'&&kook))return;
   const c=rankR(d,s).find(x=>x.km<=15&&x.p.halal!='p'&&x.p.id!='r92'&&!nos(d).includes(x.p.id)&&!avoid.includes(x.p.id)&&!L.some(m=>m.id==x.p.id)&&!(x.p.id=='r3'&&kook));
-  if(c)L.push({id:c.p.id,slot:s,done:0,s:1,t:TM[s]})})}
+  if(c)L.push({id:c.p.id,slot:s,done:0,s:1,t:d==D24&&s=='d'?DIN24:TM[s]})})}
 const keepIt=i=>i.pin||i.done,ATHM_D=d=>!!ATHDAY[d];
 function autofill(d,avoid=[]){if(ATHM_D(d))return;S.plan[d]=(S.plan[d]||[]).filter(keepIt);S.meals[d]=(S.meals[d]||[]).filter(keepIt);fillPlaces(d,avoid);fillMeals(d,avoid)}
 /* first run / upgrade: anything the family added by hand stays pinned, anything they deleted stays deleted */
@@ -256,9 +256,15 @@ const endOf=(it,o)=>o.m?hm(mm(it.t)+o.m):'';
 function athApply(d,mig){const own=i=>i.pin||i.done||!i.s;let L=(S.plan[d]||[]).filter(i=>i.a||(mig?own(i):1)),M=(S.meals[d]||[]).filter(i=>mig?own(i):1);const no=S.no=S.no||{};
  ATHS.filter(s=>s.dt==d).forEach(s=>{if(L.some(i=>i.id==s.id))return;let old=null,n=s.pid?L.findIndex(i=>i.id==s.pid&&!i.a):-1;
   if(n>=0)old=L.splice(n,1)[0];else if(s.rid){n=M.findIndex(i=>i.id==s.rid);if(n>=0)old=M.splice(n,1)[0]}
-  L.push({id:s.id,done:old?old.done:0,a:1,t:(old&&old.pin&&old.t)||s.t,...(old&&old.pin?{pin:1}:{})})});
+  L.push({id:s.id,done:old?old.done:0,a:1,t:(old&&old.pin&&old.t)||s.t,...(old&&old.pin||s.pinned?{pin:1}:{})})});
  S.plan[d]=L;S.meals[d]=M;no[d]=(no[d]||[]).filter(x=>!ATHM[x])}
 function athMigrate(){if(S.ath)return;Object.keys(ATHDAY).forEach(d=>athApply(d,1));S.ath=1;save()}
+const D24='2026-12-24',DIN24='20:30';
+/* one-time (flag d24): 24 Dec goes back to Chalkida. Only automatic suggestions change: auto coffee and auto dinner go, auto places from 16:00 on go,
+   a Chalkida dinner is suggested, and the return step is added (pinned). Anything he added, pinned, done or deleted stays. */
+function fix24(){if(S.d24)return;const L=S.plan[D24]=S.plan[D24]||[],M=S.meals[D24]=S.meals[D24]||[],auto=i=>i.s&&!i.pin&&!i.done;
+ S.plan[D24]=L.filter(i=>!(auto(i)&&(i.t||'')>='16:00'));S.meals[D24]=M.filter(m=>!(auto(m)&&(m.slot=='c'||m.slot=='s'||m.slot=='d')));
+ athApply(D24,0);fillMeals(D24,[],'d');S.d24=1;save()}
 function nowNext(d,L){const n=window.__NOW||new Date().toLocaleString('sv-SE',{timeZone:'Europe/Athens'}).slice(0,16).replace(' ','T');if(n.slice(0,10)!=d)return{};const t=n.slice(11,16);let cur,nx;
  L.filter(x=>x.o.a).forEach(x=>{const a=x.it.t;if(a<=t&&t<hm(mm(a)+(x.o.m||45)))cur=x.it.id;if(a>t&&!nx)nx=x.it.id});return{cur,nx}}
 function hsave(){const n=(($('#hotel')||{}).value||'').trim().slice(0,80);try{n?localStorage.setItem(HK,n):localStorage.removeItem(HK)}catch(e){}toast(n?'حفظنا الاسم بجوالك بس':'شلنا اسم الفندق')}
@@ -302,7 +308,7 @@ function TABS_FOOD(){return'M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8
 function itemRow(d,x){const{k,i,it,o}=x,at=`data-d="${d}" data-k="${k}" data-i="${i}"`,c=k=='p'&&!it.x&&closed(d,o),g=k=='p'?'p':it.slot=='b'||it.slot=='c'||it.slot=='s'?'b':'l';
  const pic=phs(o).length?`<div class="ph"><img src="img/t/${o.id}.jpg" alt="" loading="lazy" decoding="async"></div>`:o.wiki?`<div class="ph" data-wiki="${esc(o.wiki)}" data-n="${esc(o.en)}"><svg viewBox="0 0 24 24"><path d="${GL.p}"/></svg><span><i></i></span></div>`:`<div class="gl ${k}"><svg viewBox="0 0 24 24"><path d="${GL[g]}"/></svg></div>`;
  return `<div class="prog ${it.pin?'pinned':''} ${it.done?'done':''}"><div class="ptop"><div class="th">${pic}</div><button class="pt" data-a="info" ${at}><span class="kind">${k=='p'?(it.x?'برنامجك':'برنامج'):SN[it.slot]}</span><b>${esc(o.ar||o.en)}</b>${o.ar&&o.en?`<small>${esc(o.en)}</small>`:o.cuisine?`<small>${esc(o.cuisine)}</small>`:''}</button><input class="tm" type="time" aria-label="الوقت" value="${it.t}" ${at}></div>
- <div class="tagsr">${bkTag(d,k,it)}${c?'<span class="bt b2">غالباً مسكّر هاليوم</span>':''}${k=='r'?`<span class="bt h${o.halal}">${{v:'يقول إنه حلال',s:'بحري وخضار',u:'اسأل عن الحلال',p:'فيه خنزير',c:'حلال موثّق'}[o.halal]}</span>`:''}</div>
+ <div class="tagsr">${bkTag(d,k,it)}${c?'<span class="bt b2">غالباً مسكّر هاليوم</span>':''}${k=='r'&&it.s&&d==D24&&it.slot=='d'?'<span class="bt b1">عيد: اتصل وتأكد قبل</span>':''}${k=='r'?`<span class="bt h${o.halal}">${{v:'يقول إنه حلال',s:'بحري وخضار',u:'اسأل عن الحلال',p:'فيه خنزير',c:'حلال موثّق'}[o.halal]}</span>`:''}</div>
  <div class="acts"><button data-a="pin" ${at} class="${it.pin?'on':''}">${it.pin?'★ مثبّت':'☆ ثبّت'}</button><button data-a="swap" ${at}>بدّل</button>${it.x?'':`<a target="_blank" rel="noopener" href="${maps(k=='r'?o.q:pq(o),ll(o))}">خريطة</a>`}<button data-a="done" ${at}>${it.done?'✓ تم':'تم'}</button><button class="rm" data-a="del" ${at}>امسح</button></div></div>`}
 function emptySlot(d,s){const pl=(S.plan[d]||[]).map(i=>obj('p',i)).find(p=>p&&!p.custom);return `<div class="empty"><button data-a="addk" data-d="${d}" data-k="${s}">+ ${SN[s]}</button>${s=='l'&&pl?`<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${enc('restaurants near '+pq(pl)+', Greece')}">مطاعم قريبة في Google</a>`:''}</div>`}
 function home(){const x=dayOf(D),idx=DAYS.indexOf(x)+1,its=items(D),t=todayStr(),tr=trans(D),left=bookings().filter(b=>!b.ok&&b.b.lv==2).length,A=ATHDAY[D],hol=HOLIDAYS.find(h=>dlabel(D).startsWith(AR(h[0].split(' ')[0])+' '+h[0].split(' ')[1])),miss=A?[]:SLOTS.filter(s=>!(S.meals[D]||[]).some(m=>m.slot==s||(s=='c'&&m.slot=='s'))),mk=A?nowNext(D,its):{},lgs=(g=>{const a=its.filter(x=>x.o.g==g);return a.length?'<bdi dir="ltr">'+AR(a[0].it.t)+'–'+AR(hm(Math.max(...a.map(x=>mm(x.it.t)+(x.o.m||0)))))+'</bdi>':''});let lg='';
@@ -484,10 +490,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a=='booked'){S.bk=S.bk||{};S.bk[k]=S.bk[k]?0:1;save()}
  else if(a=='pack'){S.pack[b.dataset.k]=b.checked?1:0;save();return}
  else if(a=='export'){const u=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='escape-greece-2026-backup.json';l.click();return}
- else if(a=='reset'){if(confirm('نبدأ الجدول من جديد؟ بينمسح كل اللي ثبّته وضفته.')){snap();S.plan={};S.meals={};S.no={};DAYS.forEach(x=>autofill(x.date));Object.keys(ATHDAY).forEach(x=>athApply(x,0));save();undoToast('رجع الجدول من البداية')}}
+ else if(a=='reset'){if(confirm('نبدأ الجدول من جديد؟ بينمسح كل اللي ثبّته وضفته.')){snap();S.plan={};S.meals={};S.no={};DAYS.forEach(x=>autofill(x.date));[...Object.keys(ATHDAY),D24].forEach(x=>athApply(x,0));save();undoToast('رجع الجدول من البداية')}}
  if(b.closest('#sheet')&&['pin','done','del'].includes(a))closeSheet();
  render(1)});
-document.addEventListener('change',e=>{if(e.target.classList.contains('tm')){const q=e.target.dataset,x=S[q.k=='r'?'meals':'plan'][q.d][+q.i];if(e.target.value){x.t=e.target.value;x.pin=1;save();toast('غيّرنا الوقت وثبّتناه')}render(1);return}if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{},no:j.no||{},bk:j.bk||{},af:j.af,ath:j.ath};upgrade(0);athMigrate();save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
+document.addEventListener('change',e=>{if(e.target.classList.contains('tm')){const q=e.target.dataset,x=S[q.k=='r'?'meals':'plan'][q.d][+q.i];if(e.target.value){x.t=e.target.value;x.pin=1;save();toast('غيّرنا الوقت وثبّتناه')}render(1);return}if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{},no:j.no||{},bk:j.bk||{},af:j.af,ath:j.ath};upgrade(0);athMigrate();fix24();save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
 document.addEventListener('input',e=>{if(e.target.id=='eur'&&FX)$('#bhd').value=bhd(+e.target.value||0);if(e.target.id=='bhd'&&FX)$('#eur').value=((+e.target.value||0)/FX.rate).toFixed(2)});
 $('#sheet').addEventListener('click',e=>{if(e.target.id=='sheet')closeSheet()});
 /* fresh temperature every time the page is looked at again */
@@ -500,7 +506,7 @@ let WXT=Date.now(),VD=curDay();
 async function chk(){if(!/^https?:/.test(location.protocol)||Date.now()-T<18e4)return;T=Date.now();try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const v=((await r.text()).match(/data\.js\?v=(\w+)/)||[])[1];if(!v||v==RV||sessionStorage.getItem('esc26_upd')==v)return;
  const a=document.activeElement;if($('#sheet').classList.contains('on')||$('#lb').classList.contains('on')||(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return;sessionStorage.setItem('esc26_upd',v);location.replace(location.pathname+'?u='+v)}catch(e){}}
 setTimeout(chk,3000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()})})();
-upgrade(NEW);athMigrate();render();loadFX();
+upgrade(NEW);athMigrate();fix24();render();loadFX();
 </script>
 </body>
 </html>
