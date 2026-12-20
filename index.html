@@ -5,6 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b2545">
+<meta name="robots" content="noindex">
 <title>ESCAPE — AL SHAER FAMILY — GREECE WINTER EXPERIENCE</title>
 <style>
 :root{--navy:#0b2545;--blue:#1f6fb2;--wh:#fbf8f2;--gold:#c9a24a;--tq:#4fa8a0;--card:#fff;--ink:#14243b;--mut:#6b7a90;--line:#e6e0d3}
@@ -80,6 +81,18 @@ h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
 .mvbox{position:relative;width:100%;height:min(88vw,380px);background:linear-gradient(#cfe3f1,#eef4f8);border-radius:14px;overflow:hidden;margin:8px 0}.mvbox model-viewer{width:100%;height:100%;--poster-color:transparent;background:0}.mvld{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--navy);font-weight:700;pointer-events:none}.mvld .bar{width:70%;height:8px;border-radius:6px;background:#fff;overflow:hidden;border:1px solid var(--line)}.mvld .bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}
 .sk{border:1.5px solid var(--line);border-radius:14px;padding:10px;margin:8px 0;background:#fafcfe}.sk b{display:block;font-size:15px}.skf{margin-top:8px}
 .md{display:flex;align-items:center;gap:10px}.md .th{flex:none}.md .pt{padding:0}
+.ath{background:#e3ebf5;color:#1f4f82;border-radius:14px;padding:10px 14px;margin-bottom:8px}.ath b{font-size:19px;display:block;color:var(--navy)}
+.clash{background:#fff6e0;border:1px solid #ecd48b;border-radius:12px;padding:8px 10px;font-size:14px;margin:0 0 10px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--mut);margin:0 2px 8px}.lg i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-inline-end:4px;vertical-align:middle;background:var(--c)}
+.st{--bg:#f1f3f5;--c:#9aa5b1;display:flex;align-items:center;gap:8px;margin:0 0 6px;border-radius:14px;background:var(--bg);border-inline-start:6px solid var(--c);padding:6px 6px 6px 8px}
+.st.m,.lg .m{--bg:#fff3c4;--c:#e0b100}.st.c,.lg .c{--bg:#fde0ec;--c:#e07aa6}.st.s,.lg .s{--bg:#dcebfb;--c:#5b9be0}.st.a,.lg .a{--bg:#dcefe3;--c:#52a972}.lg .t{--c:#9aa5b1}
+.st.done{opacity:.55}.st.pinned{outline:2px solid var(--gold)}.st.g{margin-inline-start:10px}
+.tc{flex:none;width:78px;display:flex;flex-direction:column;align-items:center;gap:2px}.st .tm{width:78px;min-height:40px;font-size:15px;background:#fffc}.te{font-size:12px;color:#4c5a6e}
+.sb{flex:1;min-width:0;text-align:right;background:0;border:0;padding:0;font-family:inherit;color:var(--ink);cursor:pointer}.sb b{display:block;font-size:16px;line-height:1.3}.sb small{display:block;font-size:12.5px;color:#4c5a6e;direction:ltr;text-align:right;overflow-wrap:anywhere}
+.hw{font-size:12px;color:#4c5a6e;overflow-wrap:anywhere}.sb .tagsr{padding:3px 0 0}.bt.now{background:#1e8e5a;color:#fff}.bt.nx{background:var(--gold);color:#241a02}
+.sck{flex:none;width:44px;min-height:44px;border-radius:50%;border:1.5px solid #0003;background:#fff8;font:700 18px inherit;font-family:inherit;color:var(--navy);cursor:pointer;padding:0}.st.done .sck{background:var(--tq);color:#fff;border-color:var(--tq)}
+.grp{background:var(--navy);color:#fff;border-radius:12px;padding:6px 12px;margin:8px 0 6px;font-weight:700}.grp small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.hot input{flex:1}.sk2{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.sk2>*{flex:1 1 40%;min-height:46px}
 #lb{position:fixed;inset:0;background:#000f;z-index:40;display:none}#lb.on{display:block}.lbs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;direction:ltr;touch-action:pan-x pinch-zoom;scrollbar-width:none}.lbs::-webkit-scrollbar{display:none}.lbs figure{flex:0 0 100%;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;justify-content:center}.lbs img{width:100%;max-height:78vh;object-fit:contain}.lbs figcaption{color:#fff;font-size:12px;padding:10px 14px;text-align:left}.lbs figcaption a{color:#9cc9f5}.lbx{position:absolute;top:calc(8px + env(safe-area-inset-top));right:10px;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:#fff3;color:#fff;font-size:28px;cursor:pointer}
 </style>
 </head>
@@ -90,7 +103,7 @@ h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
 <div id="sheet"><div id="sheetc"></div></div>
 <div id="lb"></div>
 <div id="toast"></div>
-<script src="data.js?v=20261217c"></script>
+<script src="data.js?v=20261220a"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -112,10 +125,11 @@ const maps=(q,c)=>'https://www.google.com/maps/search/?api=1&query='+(c?c[0]+','
 const waze=(q,c)=>c?'https://waze.com/ul?ll='+c[0]+','+c[1]+'&navigate=yes':'https://waze.com/ul?q='+enc(q+', Greece')+'&navigate=yes';
 const ll=o=>o&&o.lat!=null?[o.lat,o.lon]:null;
 const yt=q=>'https://www.youtube.com/results?search_query='+enc(q+' Greece');
-const pq=p=>p.en.replace(/\s*\(.*?\)/g,'')+', '+p.town;
+const pq=p=>p.q||p.en.replace(/\s*\(.*?\)/g,'')+', '+p.town;
 function links(q,ytq,c){return `<div class="row" style="margin-top:8px"><a class="btn b2 sm" target="_blank" rel="noopener" href="${maps(q,c)}">Google Maps</a><a class="btn tq sm" target="_blank" rel="noopener" href="${waze(q,c)}">Waze</a><a class="btn ln sm" target="_blank" rel="noopener" href="${yt(ytq)}">YouTube</a><a class="btn gd sm" target="_blank" rel="noopener" href="${maps(q)}">التقييم في Google</a></div>`}
 /* coordinates: COORDS (data.js) -> lat/lon on places */
 [...P,...KIDS_EXTRA].forEach(p=>{const c=COORDS[p.id];p.lat=c?c[0]:null;p.lon=c?c[1]:null});
+ATHS.forEach(s=>{const r=s.pid?P.find(p=>p.id==s.pid):s.rid?R.find(x=>x.id==s.rid):null;if(r&&s.lat==null){s.lat=r.lat;s.lon=r.lon}if(r&&!s.q)s.q=s.rid?r.q:pq(r)});
 /* ---------- currency ---------- */
 let FX=null;try{FX=JSON.parse(localStorage.getItem('esc26_fx'))}catch(e){}
 async function loadFX(){
@@ -174,7 +188,7 @@ function restCard(r){const o=isOSM(r),[n0,w]=r.note.split(' · الموقع: ');
  <p style="margin:6px 0">${esc(n0)}${w?` · <a href="${esc(w)}" target="_blank" rel="noopener">الموقع</a>`:''}</p><div class="mut">الأسعار: غير مؤكد</div><div class="src">${o?`المصدر: <a href="${r.src}" target="_blank" rel="noopener">OpenStreetMap</a> © المساهمون · مو موثّق شخصياً`:`المصدر: <a href="${r.src}" target="_blank" rel="noopener">رابط</a> · تحقق ${V}`}</div>${links(r.q,r.en+' '+r.town,ll(r))}
  <div class="row" style="margin-top:8px"><button class="btn sm" data-a="add" data-k="r" data-id="${r.id}" data-slot="${F.meal=='cs'?'c':F.meal||'l'}">+ أضف لوجبة</button></div></div></div>`}
 const chips=(arr,on,a)=>`<div class="chips">${arr.map(([v,l])=>`<button class="chip ${on(v)?'on':''}" data-a="${a}" data-v="${v}">${l}</button>`).join('')}</div>`;
-const find=(k,id)=>k=='r'?R.find(r=>r.id==id):[...P,...KIDS_EXTRA,...OUTX].find(p=>p.id==id);
+const find=(k,id)=>k=='r'?R.find(r=>r.id==id):ATHM[id]||[...P,...KIDS_EXTRA,...OUTX].find(p=>p.id==id);
 /* ---------- views ---------- */
 const TABS=[['home','جدولي','M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['places','الأماكن','M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11zM12 12a2 2 0 100-4 2 2 0 000 4'],['food','المطاعم','M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10'],['map','الخريطة','M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14'],['book','الحجوزات','M3 7h18v4a2 2 0 000 4v4H3v-4a2 2 0 000-4zM14 7v12'],['more','المزيد','M5 12h.01M12 12h.01M19 12h.01']];
 const SUBTABS=['hala','wx','shop','plan','media'];
@@ -210,7 +224,7 @@ function usage(id,skip){let n=0;Object.entries(S.meals).forEach(([d,a])=>{if(d!=
 function rankP(d,skip){const a=dayOf(d).area,keep=(S.plan[d]||[]).map(i=>obj('p',i)).filter(p=>p&&!p.custom),an=keep.length?geo(keep[0]):ctr(a),else_=new Set();
  DAYS.forEach(x=>{if(x.date!=d){(S.plan[x.date]||[]).forEach(i=>else_.add(i.id));if(x.date>=startDay())(SEED[x.date]||[]).forEach(i=>else_.add(i))}});
  return allP().filter(p=>p.area==a&&!(skip||[]).includes(p.id)&&!keep.includes(p)).map(p=>({p,km:km(an,geo(p)),used:else_.has(p.id)})).sort((x,y)=>x.km-y.km)}
-function fillPlaces(d,avoid){const L=S.plan[d]=S.plan[d]||[],T=times(d),bad=p=>p.hala=='N'||closed(d,p)||nos(d).includes(p.id)||avoid.includes(p.id);
+function fillPlaces(d,avoid){if(ATHM_D(d))return;const L=S.plan[d]=S.plan[d]||[],T=times(d),bad=p=>p.hala=='N'||closed(d,p)||nos(d).includes(p.id)||avoid.includes(p.id);
  const put=p=>{const t=T.find(t=>!L.some(i=>i.t==t))||'20:45';L.push({id:p.id,done:0,s:1,t})};
  for(const id of SEED[d]||[]){const p=find('p',id);if(L.length<2&&p&&!bad(p)&&!L.some(i=>i.id==id))put(p)}
  const near=()=>rankP(d).filter(x=>!bad(x.p)&&x.km<=15);
@@ -219,12 +233,12 @@ function fillPlaces(d,avoid){const L=S.plan[d]=S.plan[d]||[],T=times(d),bad=p=>p
 function rankR(d,slot){const tr=slot=='b'&&trans(d),a=tr||dayOf(d).area,pl=(S.plan[d]||[]).slice().sort((x,y)=>(x.t||'')<(y.t||'')?-1:1).map(i=>obj('p',i)).filter(p=>p&&!p.custom),
  an=slot=='b'||slot=='d'||!pl.length?ctr(a):geo(slot=='l'?pl[0]:pl[pl.length-1]);
  return R.filter(r=>r.area==a&&(slot=='c'||slot=='s'?r.meals.includes('c')||r.meals.includes('s'):r.meals.includes(slot))).map(r=>{const k=km(an,geo(r));return{p:r,km:k,sc:k+({v:-4,s:-2,p:60}[r.halal]||0)+usage(r.id,d)*8}}).sort((x,y)=>x.sc-y.sc)}
-function fillMeals(d,avoid){const L=S.meals[d]=S.meals[d]||[],kook=(S.plan[d]||[]).some(i=>i.id==30);
+function fillMeals(d,avoid){if(ATHM_D(d))return;const L=S.meals[d]=S.meals[d]||[],kook=(S.plan[d]||[]).some(i=>i.id==30);
  SLOTS.forEach(s=>{if(L.some(m=>m.slot==s||(s=='c'&&m.slot=='s'))||(s=='c'&&kook))return;
   const c=rankR(d,s).find(x=>x.km<=15&&x.p.halal!='p'&&x.p.id!='r92'&&!nos(d).includes(x.p.id)&&!avoid.includes(x.p.id)&&!L.some(m=>m.id==x.p.id)&&!(x.p.id=='r3'&&kook));
   if(c)L.push({id:c.p.id,slot:s,done:0,s:1,t:TM[s]})})}
-const keepIt=i=>i.pin||i.done;
-function autofill(d,avoid=[]){S.plan[d]=(S.plan[d]||[]).filter(keepIt);S.meals[d]=(S.meals[d]||[]).filter(keepIt);fillPlaces(d,avoid);fillMeals(d,avoid)}
+const keepIt=i=>i.pin||i.done,ATHM_D=d=>!!ATHDAY[d];
+function autofill(d,avoid=[]){if(ATHM_D(d))return;S.plan[d]=(S.plan[d]||[]).filter(keepIt);S.meals[d]=(S.meals[d]||[]).filter(keepIt);fillPlaces(d,avoid);fillMeals(d,avoid)}
 /* first run / upgrade: anything the family added by hand stays pinned, anything they deleted stays deleted */
 function upgrade(isNew){if(S.af)return;S.no=S.no||{};S.bk=S.bk||{};const t=todayStr();
  DAYS.forEach(({date:d})=>{const L=S.plan[d]=S.plan[d]||[],M0=S.meals[d]=S.meals[d]||[];
@@ -233,6 +247,38 @@ function upgrade(isNew){if(S.af)return;S.no=S.no||{};S.bk=S.bk||{};const t=today
  DAYS.forEach(({date:d})=>{if(isNew||d>t)autofill(d);else if(d==t){if(!S.plan[d].length)fillPlaces(d,[]);fillMeals(d,[])}});
  S.af=1;save()}
 const OLDSEED={'2026-12-21':[],'2026-12-20':[10],'2026-12-29':[26]};
+/* ---------- Athens fixed programme (25-29 Dec) ---------- */
+const HK='escape_gr26_hotel',hotel=()=>{try{return localStorage.getItem(HK)||''}catch(e){return''}};
+const TYN={t:'سفر وفندق',m:'أكل',c:'حلا وقهوة',s:'تسوق',a:'نشاط'};
+const mm=t=>+t.slice(0,2)*60+ +t.slice(3,5),hm=n=>String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0');
+const endOf=(it,o)=>o.m?hm(mm(it.t)+o.m):'';
+/* mig=1: first run, drop only automatic suggestions (s, not pinned, not done) and merge his own pick of the same place into the step. mig=0: only add the steps that are missing. */
+function athApply(d,mig){const own=i=>i.pin||i.done||!i.s;let L=(S.plan[d]||[]).filter(i=>i.a||(mig?own(i):1)),M=(S.meals[d]||[]).filter(i=>mig?own(i):1);const no=S.no=S.no||{};
+ ATHS.filter(s=>s.dt==d).forEach(s=>{if(L.some(i=>i.id==s.id))return;let old=null,n=s.pid?L.findIndex(i=>i.id==s.pid&&!i.a):-1;
+  if(n>=0)old=L.splice(n,1)[0];else if(s.rid){n=M.findIndex(i=>i.id==s.rid);if(n>=0)old=M.splice(n,1)[0]}
+  L.push({id:s.id,done:old?old.done:0,a:1,t:(old&&old.pin&&old.t)||s.t,...(old&&old.pin?{pin:1}:{})})});
+ S.plan[d]=L;S.meals[d]=M;no[d]=(no[d]||[]).filter(x=>!ATHM[x])}
+function athMigrate(){if(S.ath)return;Object.keys(ATHDAY).forEach(d=>athApply(d,1));S.ath=1;save()}
+function nowNext(d,L){const n=window.__NOW||new Date().toLocaleString('sv-SE',{timeZone:'Europe/Athens'}).slice(0,16).replace(' ','T');if(n.slice(0,10)!=d)return{};const t=n.slice(11,16);let cur,nx;
+ L.filter(x=>x.o.a).forEach(x=>{const a=x.it.t;if(a<=t&&t<hm(mm(a)+(x.o.m||45)))cur=x.it.id;if(a>t&&!nx)nx=x.it.id});return{cur,nx}}
+function hsave(){const n=(($('#hotel')||{}).value||'').trim().slice(0,80);try{n?localStorage.setItem(HK,n):localStorage.removeItem(HK)}catch(e){}toast(n?'حفظنا الاسم بجوالك بس':'شلنا اسم الفندق')}
+function stepGo(o){const q=o.h?hotel():o.q,c=o.h?null:ll(o);return q||c?`<a class="btn b2 sm" target="_blank" rel="noopener" href="${maps(q,c)}">Google Maps</a><a class="btn tq sm" target="_blank" rel="noopener" href="${waze(q,c)}">Waze</a>`:''}
+const oasaCard=()=>`<details><summary>مواصلات أثينا</summary><div class="pad">${esc(OASA.t)}<br>≈ BHD ${bhd(OASA.eur)} · <a href="${OASA.u}" target="_blank" rel="noopener">المصدر oasa.gr</a> · تحقق ${ATHV}<div class="mut" style="margin-top:6px">تأكد من دوام المترو والباص بالأعياد ومن موقف الفندق. مصنع الكريسماس: كيراميكوس (خط ٣). بسيري: مونستيراكي. ليكابيتوس: إيفانغيليسموس (خط ٣) ثم طلعة مشي أو تاكسي.</div></div></details>`;
+function stepRow(d,x,mk,grp){const{i,it,o}=x,at=`data-d="${d}" data-k="p" data-i="${i}"`,e=endOf(it,o),bt=o.ty=='t'&&!BOOK[o.id]?'':bkTag(d,'p',it);
+ return (grp||'')+`<div class="st ${o.ty} ${o.g?'g':''} ${it.pin?'pinned':''} ${it.done?'done':''}" data-s="${o.id}"><div class="tc"><input class="tm" type="time" aria-label="الوقت" value="${it.t}" ${at}>${e?`<span class="te">حتى ${AR(e)}</span>`:''}</div>
+ <button class="sb" data-a="sinfo" ${at}><span class="hw">${esc(o.how||'')}</span><b>${it.pin?'★ ':''}${esc(o.ar)}</b><small>${esc(o.en)}</small><div class="tagsr">${mk.cur==it.id?'<span class="bt now">الحين</span>':mk.nx==it.id?'<span class="bt nx">التالي</span>':''}${bt}${o.hl?`<span class="bt ${o.hl[0].startsWith('ممكن')?'hp':'hu'}">${esc(o.hl[0])}</span>`:''}</div></button>
+ <button class="sck" data-a="done" ${at} aria-label="تم">${it.done?'✓':'○'}</button></div>`}
+function stepSheet(d,i){const it=S.plan[d][i],o=ATHM[it.id];if(!o)return;const b=BOOK[o.id],e=endOf(it,o),at=`data-d="${d}" data-k="p" data-i="${i}"`;
+ openSheet(`<div class="row sp"><span class="kind">${TYN[o.ty]} · <bdi dir="ltr">${AR(it.t)}${e?'–'+AR(e):''}</bdi></span><button class="x" data-a="close" aria-label="إغلاق">×</button></div>${phs(o).length?gal(o):''}
+ <h3 style="font-size:20px;margin-top:8px">${esc(o.ar)}</h3><div class="en">${esc(o.en)}</div><p>${esc(o.d||'')}</p>
+ <div class="warn"><b>كيف توصل:</b> ${esc(o.how||'')}</div>
+ ${o.hl?`<div class="warn" style="background:#fbe5e1;border-color:#e5b4ab"><b>الأكل:</b> ${esc(o.hl[1])}</div>`:''}
+ ${o.h&&!hotel()?'<div class="mut">اكتب اسم الفندق فوق بصفحة اليوم عشان تطلع الخرايط.</div>':''}
+ ${PRICE[o.pid]?priceH(PRICE[o.pid]):''}
+ ${b&&b.lv?`<div class="warn">${bkTag(d,'p',it)} ${esc(b.t)}${b.u?` <a href="${b.u}" target="_blank" rel="noopener">${esc(b.ul||'الموقع')}</a>`:''}</div>`:''}
+ ${o.src?`<div class="src">المصدر: ${o.src.map(x=>`<a href="${x[1]}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(' · ')} · تحقق ${ATHV}</div>`:''}
+ <div class="sk2">${stepGo(o)}</div>
+ <div class="acts" style="border:1px solid var(--line);border-radius:14px;overflow:hidden"><button data-a="pin" ${at} class="${it.pin?'on':''}">${it.pin?'★ مثبّت':'☆ ثبّت'}</button><button data-a="swap" ${at}>بدّل</button><button data-a="done" ${at}>${it.done?'✓ تم':'تم'}</button><button class="rm" data-a="del" ${at}>امسح</button></div>`)}
 /* ---------- bookings ---------- */
 const wd=d=>new Date(d+'T12:00Z').getUTCDay();
 function bk(d,k,it){if(it.x)return{lv:0,t:''};
@@ -240,7 +286,7 @@ function bk(d,k,it){if(it.x)return{lv:0,t:''};
  const md=d.slice(5);const hd=md=='12-25'||md=='01-01';if(hd&&'bcs'.includes(it.slot))return{lv:1,t:'يوم عيد: تأكد إنه فاتح قبل لا تروح'};if(hd||((md=='12-24'||md=='12-31')&&it.slot=='d'))return{lv:2,t:'يوم عيد: اتصل، تأكد إنه فاتح واحجز طاولة'};
  if(it.slot=='d'&&(wd(d)==5||wd(d)==6))return{lv:1,t:'عشا نهاية الأسبوع: يفضّل تحجز طاولة'};return{lv:0,t:'غالباً بدون حجز'}}
 const bkey=(d,k,it)=>d+'|'+k+'|'+it.id;
-const bkTag=(d,k,it)=>{const b=bk(d,k,it);if(!b.t)return'';const ok=(S.bk||{})[bkey(d,k,it)];return ok&&b.lv?'<span class="bt ok">✓ محجوز</span>':`<span class="bt b${b.lv}">${b.lv==2?'يحتاج حجز قبل':b.lv==1?'تأكد أو احجز قبل':k=='r'?'غالباً بدون حجز':'ما يحتاج حجز'}</span>`};
+const bkTag=(d,k,it)=>{const b=bk(d,k,it);if(!b.t)return'';const ok=(S.bk||{})[bkey(d,k,it)];return ok&&b.lv?'<span class="bt ok">✓ محجوز</span>':`<span class="bt b${b.lv}">${b.lv==2?'يحتاج حجز قبل':b.lv==1?(b.c?'تأكد قبل':'تأكد أو احجز قبل'):k=='r'?'غالباً بدون حجز':'ما يحتاج حجز'}</span>`};
 function bookings(){const o=[];DAYS.forEach(({date:d})=>{if(d<todayStr())return;items(d).forEach(x=>{const b=bk(d,x.k,x.it);if(b.lv)o.push({d,...x,b,ok:!!(S.bk||{})[bkey(d,x.k,x.it)]})})});return o}
 function book(){const L=bookings(),row=x=>`<div class="card"><div class="pad"><div class="mut">${dlabel(x.d)} · ${AR(x.it.t)}</div><h3 style="font-size:18px">${esc(x.o.ar||x.o.en)}</h3>${x.o.ar?`<div class="mut en2">${esc(x.o.en)}</div>`:''}<p style="margin:6px 0">${esc(x.b.t)}</p>
  <div class="row">${x.b.u?`<a class="btn b2" target="_blank" rel="noopener" href="${x.b.u}">${x.b.ul||'الموقع'}</a>`:''}<a class="btn ln" target="_blank" rel="noopener" href="${maps(x.k=='r'?x.o.q:pq(x.o))}">الرقم في Google</a><button class="btn ${x.ok?'tq':'gd'}" data-a="booked" data-k="${esc(bkey(x.d,x.k,x.it))}">${x.ok?'✓ محجوز':'حجزته'}</button></div></div></div>`;
@@ -259,18 +305,20 @@ function itemRow(d,x){const{k,i,it,o}=x,at=`data-d="${d}" data-k="${k}" data-i="
  <div class="tagsr">${bkTag(d,k,it)}${c?'<span class="bt b2">غالباً مسكّر هاليوم</span>':''}${k=='r'?`<span class="bt h${o.halal}">${{v:'يقول إنه حلال',s:'بحري وخضار',u:'اسأل عن الحلال',p:'فيه خنزير',c:'حلال موثّق'}[o.halal]}</span>`:''}</div>
  <div class="acts"><button data-a="pin" ${at} class="${it.pin?'on':''}">${it.pin?'★ مثبّت':'☆ ثبّت'}</button><button data-a="swap" ${at}>بدّل</button>${it.x?'':`<a target="_blank" rel="noopener" href="${maps(k=='r'?o.q:pq(o),ll(o))}">خريطة</a>`}<button data-a="done" ${at}>${it.done?'✓ تم':'تم'}</button><button class="rm" data-a="del" ${at}>امسح</button></div></div>`}
 function emptySlot(d,s){const pl=(S.plan[d]||[]).map(i=>obj('p',i)).find(p=>p&&!p.custom);return `<div class="empty"><button data-a="addk" data-d="${d}" data-k="${s}">+ ${SN[s]}</button>${s=='l'&&pl?`<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${enc('restaurants near '+pq(pl)+', Greece')}">مطاعم قريبة في Google</a>`:''}</div>`}
-function home(){const x=dayOf(D),idx=DAYS.indexOf(x)+1,its=items(D),t=todayStr(),tr=trans(D),left=bookings().filter(b=>!b.ok&&b.b.lv==2).length,hol=HOLIDAYS.find(h=>dlabel(D).startsWith(AR(h[0].split(' ')[0])+' '+h[0].split(' ')[1])),miss=SLOTS.filter(s=>!(S.meals[D]||[]).some(m=>m.slot==s||(s=='c'&&m.slot=='s')));
+function home(){const x=dayOf(D),idx=DAYS.indexOf(x)+1,its=items(D),t=todayStr(),tr=trans(D),left=bookings().filter(b=>!b.ok&&b.b.lv==2).length,A=ATHDAY[D],hol=HOLIDAYS.find(h=>dlabel(D).startsWith(AR(h[0].split(' ')[0])+' '+h[0].split(' ')[1])),miss=A?[]:SLOTS.filter(s=>!(S.meals[D]||[]).some(m=>m.slot==s||(s=='c'&&m.slot=='s'))),mk=A?nowNext(D,its):{},lgs=(g=>{const a=its.filter(x=>x.o.g==g);return a.length?'<bdi dir="ltr">'+AR(a[0].it.t)+'–'+AR(hm(Math.max(...a.map(x=>mm(x.it.t)+(x.o.m||0)))))+'</bdi>':''});let lg='';
  return `<div class="days" id="days">${DAYS.map(y=>`<button data-a="day" data-d="${y.date}" class="${y.date==D?'on':''} ${y.date<t?'past':''}"><span>${y.date==t?'اليوم':dlabel(y.date).split(' · ')[1]}</span><b>${AR(+y.date.slice(8))}</b><span class="dw" data-w="${y.date}"></span></button>`).join('')}</div>
  <div class="dayt"><div><h1>${dlabel(D)}</h1><div class="mut">اليوم ${AR(idx)} من ${AR(DAYS.length)} · ${AREAS[x.area]}</div></div>${D!=curDay()?'<button class="chip" data-a="today">ارجع لليوم</button>':''}</div>
  <div id="hw"><div class="wx wload">جاري تحميل الطقس…</div></div>
  ${left?`<button class="bookbar" data-a="tab" data-v="book"><b>${AR(left)}</b><span>أشياء لازم تحجزها قبل</span><span>شوفها ‹</span></button>`:''}
  ${hol?`<div class="warn"><b>${AR(hol[0])}</b>: ${esc(hol[1])}</div>`:''}
+ ${ATHCLASH[D]?`<div class="clash"><b>انتبه:</b> ${esc(ATHCLASH[D])}</div>`:''}
+ ${A?`<div class="ath"><b>${esc(A.n)}</b>${esc(A.x)}</div><div class="own hot"><input id="hotel" maxlength="80" aria-label="اسم الفندق" placeholder="اكتب اسم فندقك (ينحفظ بجوالك بس)" value="${esc(hotel())}"><button class="btn" data-a="hsave">احفظ</button></div>${oasaCard()}<div class="lg">${Object.entries(TYN).map(([k,l])=>`<span class="${k}"><i></i>${l}</span>`).join('')}</div>`:''}
  <div class="prow"><h2>برنامج اليوم</h2><button class="chip" data-a="pinall" data-d="${D}">★ ثبّت اليوم كله</button></div>
- ${tr?`<div class="trans">الانتقال من ${AREAS[tr]} إلى ${AREAS[x.area]} الصبح</div>`:''}
- ${its.map(i=>itemRow(D,i)).join('')||'<div class="mut pad">ما في برنامج لهاليوم. اضغط «عبّي اليوم».</div>'}
+ ${tr&&!A?`<div class="trans">الانتقال من ${AREAS[tr]} إلى ${AREAS[x.area]} الصبح</div>`:''}
+ ${its.map(i=>{if(!i.o.a){lg='';return itemRow(D,i)}const g=i.o.g,h=g&&g!=lg?`<div class="grp">${esc(ATHG[g].ar)} · ${lgs(g)}<small>${esc(ATHG[g].x)}</small></div>`:'';lg=g||'';return stepRow(D,i,mk,h)}).join('')||'<div class="mut pad">ما في برنامج لهاليوم. اضغط «عبّي اليوم».</div>'}
  ${miss.map(s=>emptySlot(D,s)).join('')}
  <button class="btn bigb" data-a="addk" data-d="${D}" data-k="p">+ أضف برنامج</button>
- <div class="row" style="margin-top:10px"><button class="btn ln" data-a="again" data-d="${D}">اقتراح ثاني لليوم</button><button class="btn gd" data-a="fillall">عبّي الجدول كامل</button></div>
+ <div class="row" style="margin-top:10px">${A?`<button class="btn ln" data-a="athrest" data-d="${D}">رجّع البرنامج الأصلي</button>`:`<button class="btn ln" data-a="again" data-d="${D}">اقتراح ثاني لليوم</button>`}<button class="btn gd" data-a="fillall">عبّي الجدول كامل</button></div>
  <div class="mut" style="margin:8px 2px">المثبّت ★ ما يتغيّر أبداً. التعبئة تبدّل بس الاقتراحات اللي ما ثبّتها.</div>`}
 const CLIM={chalkida:[5,17],steni:[0,10],trikala:[0,12],elati:[-3,8],kalambaka:[-1,11],athens:[6,17],arachova:[-3,10],parnassos:[-5,5]};
 function heroWx(o,d,k){const l=LOCS.find(x=>x.k==k),j=o&&o.j,n=j?j.daily.time.indexOf(d):-1;
@@ -310,7 +358,7 @@ function wxView(){wxSel=wxSel||locOf(curDay());return back+chips(LOCS.map(l=>[l.
 function plan(){return back+DAYS.map(x=>`<button class="card pad opt" data-a="day" data-d="${x.date}"><div class="row sp"><b>${dlabel(x.date)}</b><span class="tag n">${AREAS[x.area]}</span></div>${items(x.date).map(i=>`<div style="font-size:15px;margin-top:4px"><span class="mut" style="font-size:14px">${AR(i.it.t)}</span> ${i.it.pin?'★ ':''}${esc(i.o.ar||i.o.en)}</div>`).join('')||'<div class="mut">فاضي</div>'}</button>`).join('')+`<div class="row"><button class="btn gd" data-a="export">نسخة احتياطية</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label><button class="btn ln" data-a="reset">ابدأ الجدول من جديد</button></div>`}
 function more(){const pk=Object.entries(PACK).map(([w,l])=>`<details><summary>${w=='common'?'أغراض عامة':'شنطة '+w}</summary>${l.map(it=>`<label class="it"><input type="checkbox" data-a="pack" data-k="${esc(w+'|'+it)}" ${S.pack[w+'|'+it]?'checked':''}><span class="t">${esc(it)}</span></label>`).join('')}</details>`).join('');
  return `<div class="row" style="margin-bottom:10px"><button class="btn b2" data-a="tab" data-v="shop">التسوق والآوتلت</button><button class="btn" data-a="tab" data-v="hala">عالم هالة</button><button class="btn tq" data-a="tab" data-v="wx">الطقس</button><button class="btn gd" data-a="tab" data-v="plan">كل الأيام مرة وحدة</button><button class="btn ln" data-a="tab" data-v="media">صور وفيديو و3D</button></div><details open><summary>محوّل اليورو ⇄ الدينار البحريني</summary><div class="pad">${fxLine()}<div style="margin:10px 0 4px">EUR</div><input type="number" inputmode="decimal" id="eur" value="100"><div style="margin:10px 0 4px">BHD</div><input type="number" inputmode="decimal" id="bhd" value="${FX?bhd(100):''}"></div></details>
- <h2>قائمة التجهيز</h2>${pk}
+ ${oasaCard()}<h2>قائمة التجهيز</h2>${pk}
  <details><summary>تنبيهات الأعياد (تحقق قبل الروحة)</summary>${HOLIDAYS.map(h=>`<div class="warn"><b>${h[0]}</b>: ${h[1]}</div>`).join('')}<div class="mut" style="padding-bottom:8px">هذي ملاحظات عامة مو جدول رسمي. تأكد من ساعات كل موقع.</div></details>
  <details><summary>بطاقة الأكل الحلال (عربي / يوناني)</summary>${GREEK.map(g=>`<div>${g[0]}</div><div class="gr">${g[1]}</div>`).join('')}<div class="warn">الجيروس السياحي أحياناً يخلط خنزير ودجاج على نفس السيخ. الأسماك والخضار أأمن، واسأل دائماً عن اللحم الحلال.</div></details>
  <details><summary>نسخة احتياطية</summary><div class="row pad"><button class="btn gd" data-a="export">تصدير JSON</button><label class="btn ln">استيراد<input type="file" class="imp" accept=".json" hidden></label></div></details>
@@ -358,11 +406,11 @@ function render(keep){const y=scrollY;$('#view').innerHTML=VIEWS[tab]();if(tab==
  if(tab=='home')paintHome();
  if(tab=='wx'){const k=wxSel;wx(k).then(o=>{const l=LOCS.find(x=>x.k==k),b=$('#wbox');if(b&&k==wxSel)b.innerHTML=curCard(o,l)+'<h2>الأيام الجاية</h2>'+tripStrip(o)+'<div class="src">توقعات Open-Meteo تغطي ١٦ يوم فقط.</div>'}).catch(()=>{$('#wbox')&&($('#wbox').textContent='تعذر جلب الطقس. تأكد من الإنترنت.')})}}
 /* ---------- media: photos / videos / 3D (loaded only when tapped) ---------- */
-const phs=p=>(MEDIA[p.id]||{ph:[]}).ph||[],vds=p=>(MEDIA[p.id]||{}).v||[],mph=(id,i)=>`img/${id}_${i+1}.jpg`;
+const phs=p=>(MEDIA[p.pid||p.id]||{ph:[]}).ph||[],vds=p=>(MEDIA[p.id]||{}).v||[],mph=(id,i)=>`img/${id}_${i+1}.jpg`;
 const mods=p=>p.lat==null?[]:MODELS.filter(m=>!m.g&&p.lon>=m.b[0]&&p.lat>=m.b[1]&&p.lon<=m.b[2]&&p.lat<=m.b[3]).sort((a,b)=>(a.b[2]-a.b[0])*(a.b[3]-a.b[1])-(b.b[2]-b.b[0])*(b.b[3]-b.b[1])).slice(0,2);
 const sks=p=>SK.filter(s=>s.pl.includes(p.id));
 const crd=(id,x)=>`<a target="_blank" rel="noopener" href="https://commons.wikimedia.org/wiki/File:${enc(x[0].replace(/ /g,'_'))}">${esc(x[1]||'Wikimedia Commons')}</a> · ${esc(x[2])}`;
-function gal(p){return `<div class="gal">${phs(p).map((x,i)=>`<button class="gs" data-a="lb" data-id="${p.id}" data-i="${i}" aria-label="كبّر الصورة"><img src="${mph(p.id,i)}" alt="${esc(p.en)}" ${i?'loading="lazy" ':''}decoding="async"><i>${AR(i+1)}/${AR(phs(p).length)}</i></button>`).join('')}</div>`}
+function gal(p){const q=p.pid||p.id;return `<div class="gal">${phs(p).map((x,i)=>`<button class="gs" data-a="lb" data-id="${q}" data-i="${i}" aria-label="كبّر الصورة"><img src="${mph(q,i)}" alt="${esc(p.en)}" ${i?'loading="lazy" ':''}decoding="async"><i>${AR(i+1)}/${AR(phs(p).length)}</i></button>`).join('')}</div>`}
 function mediaBtn(p){const a=[phs(p).length&&'صور ('+AR(phs(p).length)+')',vds(p).length&&'فيديو ('+AR(vds(p).length)+')',(mods(p).length||sks(p).length)&&'3D'].filter(Boolean);return a.length?`<div class="row" style="margin-top:8px"><button class="btn sm b2" data-a="media" data-id="${p.id}">${a.join(' · ')}</button></div>`:''}
 function mediaMore(p){const L=phs(p),V=vds(p),M=mods(p),K=sks(p);let h='';
  if(L.length)h+=`<div class="gcr" style="padding:6px 0 0"><details><summary>اضغط الصورة لتكبيرها · حقوق الصور (${AR(L.length)})</summary>${L.map((x,i)=>`<div>${AR(i+1)}. ${crd(p.id,x)}</div>`).join('')}<div>Wikimedia Commons · رخص مفتوحة</div></details></div>`;
@@ -421,9 +469,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a=='done'){const x=S[k=='r'?'meals':'plan'][d][i];x.done=x.done?0:1;save()}
  else if(a=='del'){snap();const x=S[k=='r'?'meals':'plan'][d].splice(i,1)[0];if(!x.x)((S.no=S.no||{})[d]=S.no[d]||[]).push(x.id);save();undoToast('مسحناه')}
  else if(a=='undo'){if(SNAP){S=JSON.parse(SNAP);SNAP=null;save()}$('#toast').style.display='none'}
- else if(a=='again'){snap();const c=[...(S.plan[d]||[]),...(S.meals[d]||[])].filter(x=>!keepIt(x));if(!c.length){toast('كل شي مثبّت. شيل تثبيت شي عشان نبدّله');return}
+ else if(a=='again'){if(ATHM_D(d)){toast('برنامج أثينا ثابت. اضغط «رجّع البرنامج الأصلي»');return}snap();const c=[...(S.plan[d]||[]),...(S.meals[d]||[])].filter(x=>!keepIt(x));if(!c.length){toast('كل شي مثبّت. شيل تثبيت شي عشان نبدّله');return}
   AV[d]=[...(AV[d]||[]),...c.map(x=>x.id)];autofill(d,AV[d]);const n=[...S.plan[d],...S.meals[d]].filter(x=>!keepIt(x)).length;if(n<c.length){AV[d]=c.map(x=>x.id);S=JSON.parse(SNAP);autofill(d,AV[d])}save();undoToast('هذا اقتراح ثاني')}
- else if(a=='fillall'){snap();const f=startDay();let n=0;DAYS.forEach(x=>{if(x.date>=f){S.plan[x.date]=(S.plan[x.date]||[]).filter(keepIt);S.meals[x.date]=(S.meals[x.date]||[]).filter(keepIt)}});DAYS.forEach(x=>{if(x.date>=f){autofill(x.date);n++}});save();undoToast('تعبّى الجدول: '+AR(n)+' يوم')}
+ else if(a=='fillall'){snap();const f=startDay();let n=0;DAYS.forEach(x=>{if(x.date>=f&&!ATHM_D(x.date)){S.plan[x.date]=(S.plan[x.date]||[]).filter(keepIt);S.meals[x.date]=(S.meals[x.date]||[]).filter(keepIt)}});DAYS.forEach(x=>{if(x.date>=f){autofill(x.date);n++}});save();undoToast('تعبّى الجدول: '+AR(n)+' يوم')}
+ else if(a=='sinfo'){stepSheet(d,i);return}
+ else if(a=='athrest'){snap();athApply(d,0);save();undoToast('رجعنا برنامج اليوم الأصلي')}
+ else if(a=='hsave'){hsave()}
  else if(a=='addk'){PK={d,k};picker();return}
  else if(a=='swap'){const x=S[k=='r'?'meals':'plan'][d][i];PK={d,k:k=='r'?(x.slot=='s'?'c':x.slot):'p',ref:{k,i}};picker();return}
  else if(a=='pk'){PK.k=v;picker();return}
@@ -433,9 +484,10 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b
  else if(a=='booked'){S.bk=S.bk||{};S.bk[k]=S.bk[k]?0:1;save()}
  else if(a=='pack'){S.pack[b.dataset.k]=b.checked?1:0;save();return}
  else if(a=='export'){const u=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='escape-greece-2026-backup.json';l.click();return}
- else if(a=='reset'){if(confirm('نبدأ الجدول من جديد؟ بينمسح كل اللي ثبّته وضفته.')){snap();S.plan={};S.meals={};S.no={};DAYS.forEach(x=>autofill(x.date));save();undoToast('رجع الجدول من البداية')}}
+ else if(a=='reset'){if(confirm('نبدأ الجدول من جديد؟ بينمسح كل اللي ثبّته وضفته.')){snap();S.plan={};S.meals={};S.no={};DAYS.forEach(x=>autofill(x.date));Object.keys(ATHDAY).forEach(x=>athApply(x,0));save();undoToast('رجع الجدول من البداية')}}
+ if(b.closest('#sheet')&&['pin','done','del'].includes(a))closeSheet();
  render(1)});
-document.addEventListener('change',e=>{if(e.target.classList.contains('tm')){const q=e.target.dataset,x=S[q.k=='r'?'meals':'plan'][q.d][+q.i];if(e.target.value){x.t=e.target.value;x.pin=1;save();toast('غيّرنا الوقت وثبّتناه')}render(1);return}if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{},no:j.no||{},bk:j.bk||{},af:j.af};upgrade(0);save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
+document.addEventListener('change',e=>{if(e.target.classList.contains('tm')){const q=e.target.dataset,x=S[q.k=='r'?'meals':'plan'][q.d][+q.i];if(e.target.value){x.t=e.target.value;x.pin=1;save();toast('غيّرنا الوقت وثبّتناه')}render(1);return}if(e.target.classList.contains('imp')){const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const j=JSON.parse(t);if(j.v!==1||typeof j.plan!='object')throw 0;S={v:1,plan:j.plan,meals:j.meals||{},pack:j.pack||{},no:j.no||{},bk:j.bk||{},af:j.af,ath:j.ath};upgrade(0);athMigrate();save();toast('تم الاستيراد');render()}catch(x){alert('ملف غير صالح')}})}});
 document.addEventListener('input',e=>{if(e.target.id=='eur'&&FX)$('#bhd').value=bhd(+e.target.value||0);if(e.target.id=='bhd'&&FX)$('#eur').value=((+e.target.value||0)/FX.rate).toFixed(2)});
 $('#sheet').addEventListener('click',e=>{if(e.target.id=='sheet')closeSheet()});
 /* fresh temperature every time the page is looked at again */
@@ -448,7 +500,7 @@ let WXT=Date.now(),VD=curDay();
 async function chk(){if(!/^https?:/.test(location.protocol)||Date.now()-T<18e4)return;T=Date.now();try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const v=((await r.text()).match(/data\.js\?v=(\w+)/)||[])[1];if(!v||v==RV||sessionStorage.getItem('esc26_upd')==v)return;
  const a=document.activeElement;if($('#sheet').classList.contains('on')||$('#lb').classList.contains('on')||(a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)))return;sessionStorage.setItem('esc26_upd',v);location.replace(location.pathname+'?u='+v)}catch(e){}}
 setTimeout(chk,3000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)chk()})})();
-upgrade(NEW);render();loadFX();
+upgrade(NEW);athMigrate();render();loadFX();
 </script>
 </body>
 </html>
