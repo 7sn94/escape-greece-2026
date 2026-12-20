@@ -103,7 +103,7 @@ h1{font-size:24px;margin:0;color:var(--navy);line-height:1.2}
 <div id="sheet"><div id="sheetc"></div></div>
 <div id="lb"></div>
 <div id="toast"></div>
-<script src="data.js?v=20261220a"></script>
+<script src="data.js?v=20261220z"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -312,14 +312,14 @@ function home(){const x=dayOf(D),idx=DAYS.indexOf(x)+1,its=items(D),t=todayStr()
  ${left?`<button class="bookbar" data-a="tab" data-v="book"><b>${AR(left)}</b><span>أشياء لازم تحجزها قبل</span><span>شوفها ‹</span></button>`:''}
  ${hol?`<div class="warn"><b>${AR(hol[0])}</b>: ${esc(hol[1])}</div>`:''}
  ${ATHCLASH[D]?`<div class="clash"><b>انتبه:</b> ${esc(ATHCLASH[D])}</div>`:''}
- ${A?`<div class="ath"><b>${esc(A.n)}</b>${esc(A.x)}</div><div class="own hot"><input id="hotel" maxlength="80" aria-label="اسم الفندق" placeholder="اكتب اسم فندقك (ينحفظ بجوالك بس)" value="${esc(hotel())}"><button class="btn" data-a="hsave">احفظ</button></div>${oasaCard()}<div class="lg">${Object.entries(TYN).map(([k,l])=>`<span class="${k}"><i></i>${l}</span>`).join('')}</div>`:''}
+ ${A?`<div class="ath"><b>${esc(A.n)}</b>${esc(A.x)}</div><div class="lg">${Object.entries(TYN).map(([k,l])=>`<span class="${k}"><i></i>${l}</span>`).join('')}</div>`:''}
  <div class="prow"><h2>برنامج اليوم</h2><button class="chip" data-a="pinall" data-d="${D}">★ ثبّت اليوم كله</button></div>
  ${tr&&!A?`<div class="trans">الانتقال من ${AREAS[tr]} إلى ${AREAS[x.area]} الصبح</div>`:''}
  ${its.map(i=>{if(!i.o.a){lg='';return itemRow(D,i)}const g=i.o.g,h=g&&g!=lg?`<div class="grp">${esc(ATHG[g].ar)} · ${lgs(g)}<small>${esc(ATHG[g].x)}</small></div>`:'';lg=g||'';return stepRow(D,i,mk,h)}).join('')||'<div class="mut pad">ما في برنامج لهاليوم. اضغط «عبّي اليوم».</div>'}
  ${miss.map(s=>emptySlot(D,s)).join('')}
  <button class="btn bigb" data-a="addk" data-d="${D}" data-k="p">+ أضف برنامج</button>
  <div class="row" style="margin-top:10px">${A?`<button class="btn ln" data-a="athrest" data-d="${D}">رجّع البرنامج الأصلي</button>`:`<button class="btn ln" data-a="again" data-d="${D}">اقتراح ثاني لليوم</button>`}<button class="btn gd" data-a="fillall">عبّي الجدول كامل</button></div>
- <div class="mut" style="margin:8px 2px">المثبّت ★ ما يتغيّر أبداً. التعبئة تبدّل بس الاقتراحات اللي ما ثبّتها.</div>`}
+ <div class="mut" style="margin:8px 2px">المثبّت ★ ما يتغيّر أبداً. التعبئة تبدّل بس الاقتراحات اللي ما ثبّتها.</div>${A?`<div class="own hot"><input id="hotel" maxlength="80" aria-label="اسم الفندق" placeholder="اكتب اسم فندقك (ينحفظ بجوالك بس)" value="${esc(hotel())}"><button class="btn" data-a="hsave">احفظ</button></div>${oasaCard()}`:''}`}
 const CLIM={chalkida:[5,17],steni:[0,10],trikala:[0,12],elati:[-3,8],kalambaka:[-1,11],athens:[6,17],arachova:[-3,10],parnassos:[-5,5]};
 function heroWx(o,d,k){const l=LOCS.find(x=>x.k==k),j=o&&o.j,n=j?j.daily.time.indexOf(d):-1;
  if(n<0){const c=CLIM[k];return `<div class="wx cloud"><div class="wrow">${ico('part',92)}<div class="wt est"><b>من ${R0(c[0])}° إلى ${R0(c[1])}°</b></div></div><div class="wl">${l.ar} · تقدير عام للموسم، مو توقع مؤكد</div></div>`}
